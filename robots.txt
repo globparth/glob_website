@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://globparth.github.io/glob_website/sitemap.xml
+Sitemap: https://globriddge.co/sitemap.xml
