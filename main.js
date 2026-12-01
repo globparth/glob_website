@@ -15,14 +15,7 @@ var REVIEWS=[
   {demo:true,quote:"The assistant went live with a test set behind it, so we knew how often it was right before customers saw it.",name:"Client name",role:"Designation, Company"}
 ];
 /* TOOLS: list only what the team actually uses. */
-var TOOLS=[
-  ["Python","Data and AI"],["SQL","Data and AI"],["Apache Spark","Data and AI"],["Databricks","Data and AI"],["dbt","Data and AI"],["Apache Airflow","Data and AI"],["PostgreSQL","Data and AI"],["Large language model APIs","Data and AI"],["Vector search","Data and AI"],
-  ["Amazon Web Services","Cloud and DevOps"],["Microsoft Azure","Cloud and DevOps"],["Google Cloud","Cloud and DevOps"],["Docker","Cloud and DevOps"],["Kubernetes","Cloud and DevOps"],["Terraform","Cloud and DevOps"],["GitHub Actions","Cloud and DevOps"],
-  ["FastAPI","Apps"],["Node.js","Apps"],["React","Apps"],["Supabase","Apps"],
-  ["n8n","Automation"],["Power Automate","Automation"],["Make","Automation"],["Zapier","Automation"],
-  ["Power BI","Analytics"],["Metabase","Analytics"],["Looker Studio","Analytics"],
-  ["Wazuh","Security"],["OWASP ZAP","Security"],["Nmap","Security"],["Burp Suite","Security"]
-];
+var TOOLS=[];
 var LEVELS=[
   {h:"Rules only",p:"The steps never change, so plain automation is cheaper and more reliable than AI.",e:"Payment reminders go out on day 30, 40 and 45. Finance gets an alert when an invoice passes 45 days."},
   {h:"Rules with AI reading",p:"AI reads documents that arrive in many formats. Fixed rules decide what happens next.",e:"AI pulls the fields from purchase orders in any layout. Rules check them against the ERP and flag mismatches."},
