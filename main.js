@@ -9,10 +9,11 @@ var CONFIG={
 };
 /* REVIEWS: replace with real, permissioned feedback and set demo to false. */
 var REVIEWS=[
-  {demo:true,quote:"The diagnostic gave us a plan our finance team could read and a quote we could say yes or no to.",name:"Client name",role:"Designation, Company"},
-  {demo:true,quote:"They told us plainly what an approved auditor had to sign, and prepared everything else.",name:"Client name",role:"Designation, Company"},
-  {demo:true,quote:"One named owner, a weekly note and no surprises on delivery.",name:"Client name",role:"Designation, Company"},
-  {demo:true,quote:"The assistant went live with a test set behind it, so we knew how often it was right before customers saw it.",name:"Client name",role:"Designation, Company"}
+  {quote:"Globriddge set up a CRM and automations for us. Every enquiry is now tracked, follow-ups go out on time, and our team spends far less time on manual work. Professional, responsive and easy to work with.",name:"Suyog Raj Developers",role:"CRM and automation"},
+  {quote:"Globriddge built websites for our society and our women\u2019s credit society that are clear, quick to load and easy for our members to use. The team understood what we needed and delivered on time.",name:"Dhanashree Multistate",role:"Websites"},
+  {quote:"Our new website finally presents the factory the way it deserves. Globriddge handled everything, from content to launch, and kept us updated at every step.",name:"Sitaram Sugars",role:"Website"},
+  {quote:"Globriddge understood our business quickly and delivered exactly what we asked for. Clear communication and dependable delivery throughout.",name:"Nutriplex",role:"Client"},
+  {quote:"We\u2019ve worked alongside the Globriddge team on several client projects. They\u2019re strong on data, automation and engineering, and they deliver what they promise.",name:"Varient Designs",role:"Partner studio"}
 ];
 /* TOOLS: list only what the team actually uses. */
 var TOOLS=[];
