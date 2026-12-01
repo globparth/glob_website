@@ -598,3 +598,6 @@ img.noimg{visibility:hidden}
 .band,.help{border-radius:28px}
 }
 @media (prefers-reduced-motion:reduce){.vbg img,.pfig img{animation:none}.marq .mt{animation:none;flex-wrap:wrap;width:auto}}
+.icard ul.pts{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:8px}
+.icard ul.pts li{position:relative;padding-left:22px;font-size:15px;line-height:1.45;color:var(--ink)}
+.icard ul.pts li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--acc)}

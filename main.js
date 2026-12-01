@@ -222,5 +222,5 @@ var DEADLINES=[
   }
 })();
 
-/* photos: hide any that fail to load so the dark tint shows instead */
-(function(){document.querySelectorAll('img').forEach(function(im){function bad(){im.classList.add('noimg')}if(im.complete&&im.naturalWidth===0&&im.src)bad();im.addEventListener('error',bad)})})();
+/* photos: if a Pexels file name fails, try its other extensions, then hide it so the dark tint shows */
+(function(){var EXT=['.jpeg','.png','.jpg'];document.querySelectorAll('img').forEach(function(im){function bad(){var m=/pexels-photo-(\d+)(\.[a-z]+)/.exec(im.src);if(m){var i=EXT.indexOf(m[2]);if(i>-1&&i<EXT.length-1){im.src=im.src.replace(m[2],EXT[i+1]);return}}im.classList.add('noimg')}if(im.complete&&im.naturalWidth===0&&im.src)bad();im.addEventListener('error',bad)})})();
