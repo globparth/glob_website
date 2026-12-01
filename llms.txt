@@ -1,0 +1,20 @@
+# Globriddge
+
+> Globriddge is an AI-led technology services company headquartered in Kharadi, Pune, India. It helps businesses reinvent, grow and lead with data and AI, intelligent automation, digital engineering (custom software) and cyber resilience.
+
+Contact: +91 88055 55599 · Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Kharadi, Pune 411014 · https://globriddge.co/contact.html
+
+## Services
+- [Data and AI](https://globriddge.co/data-ai-implementation.html): Data and AI services in Pune: data pipelines, live dashboards and AI assistants that answer from your own documents, tested before they go live.
+- [Intelligent automation](https://globriddge.co/business-automation.html): AI-powered business process automation in Pune: orders, invoices, documents, follow-ups and approvals automated, with a person approving what matters.
+- [Digital engineering](https://globriddge.co/custom-software.html): Custom software development in Pune: web apps, portals, CRMs, internal tools and integrations with accounting, CRM and WhatsApp. You own the code.
+- [Cyber resilience](https://globriddge.co/cybersecurity-compliance.html): Cybersecurity services in Pune: security reviews, fixes, monitoring, tested backups and audit-ready evidence for growing companies and regulated firms.
+- [Technology advisory](https://globriddge.co/cto-as-a-service.html): Fractional CTO and technology advisory from Pune: technology roadmap, architecture, vendor and hiring decisions, and due diligence, by the month.
+- [Global capability centres](https://globriddge.co/capability-centre-enablement.html): Set up and scale a Global Capability Centre in India: engineering teams, cloud and security baseline, hiring and onboarding, with Globriddge in Pune.
+
+## Company
+- [Industries](https://globriddge.co/industries.html): manufacturing, distribution, real estate, CA firms, education, pharma, IT companies, finance.
+- [How we work](https://globriddge.co/approach.html): diagnose, build, run, each with its own fixed scope.
+- [About](https://globriddge.co/about.html)
+- [Insights](https://globriddge.co/insights.html)
+- [Careers](https://globriddge.co/careers.html)

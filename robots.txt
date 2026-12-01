@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /pipeline-monitor-app.html
+Disallow: /sample-data/
 
 Sitemap: https://globriddge.co/sitemap.xml
