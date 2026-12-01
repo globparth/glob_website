@@ -221,3 +221,6 @@ var DEADLINES=[
     if(!reduce){if('IntersectionObserver' in window)new IntersectionObserver(function(es){run=es[0].isIntersecting}).observe(cv);requestAnimationFrame(loop)}
   }
 })();
+
+/* photos: hide any that fail to load so the dark tint shows instead */
+(function(){document.querySelectorAll('img').forEach(function(im){function bad(){im.classList.add('noimg')}if(im.complete&&im.naturalWidth===0&&im.src)bad();im.addEventListener('error',bad)})})();
