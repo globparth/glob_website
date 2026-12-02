@@ -1,20 +1,31 @@
 # Globriddge
 
-> Globriddge is an AI-led technology services company headquartered in Kharadi, Pune, India. It helps businesses reinvent, grow and lead with data and AI, intelligent automation, digital engineering (custom software) and cyber resilience.
+> Globriddge is an AI-led technology services company headquartered in Kharadi, Pune, Maharashtra, India. It helps growing businesses reinvent, grow and lead with data and AI, intelligent automation, digital engineering (custom software) and cyber resilience, plus technology advisory and global capability centre set-up.
 
-Contact: +91 88055 55599 · Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Kharadi, Pune 411014 · https://globriddge.co/contact.html
+- Legal name: Globriddge International Private Limited
+- Address: Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Tukaram Nagar, Kharadi, Pune, Maharashtra 411014, India
+- Phone: +91 88055 55599
+- Website: https://globriddge.co/
+- Serves: Pune, Mumbai, across India and worldwide
+- Industries: manufacturing, distribution, real estate and construction, CA and accounting firms, education, pharma and healthcare, IT and software companies, finance
+- How work runs: a paid diagnostic, a fixed-scope build with one named owner, and a monthly run plan; prices are quoted after the diagnostic
 
 ## Services
-- [Data and AI](https://globriddge.co/data-ai-implementation.html): Data and AI services in Pune: data pipelines, live dashboards and AI assistants that answer from your own documents, tested before they go live.
-- [Intelligent automation](https://globriddge.co/business-automation.html): AI-powered business process automation in Pune: orders, invoices, documents, follow-ups and approvals automated, with a person approving what matters.
-- [Digital engineering](https://globriddge.co/custom-software.html): Custom software development in Pune: web apps, portals, CRMs, internal tools and integrations with accounting, CRM and WhatsApp. You own the code.
-- [Cyber resilience](https://globriddge.co/cybersecurity-compliance.html): Cybersecurity services in Pune: security reviews, fixes, monitoring, tested backups and audit-ready evidence for growing companies and regulated firms.
-- [Technology advisory](https://globriddge.co/cto-as-a-service.html): Fractional CTO and technology advisory from Pune: technology roadmap, architecture, vendor and hiring decisions, and due diligence, by the month.
-- [Global capability centres](https://globriddge.co/capability-centre-enablement.html): Set up and scale a Global Capability Centre in India: engineering teams, cloud and security baseline, hiring and onboarding, with Globriddge in Pune.
+- [Data and AI](https://globriddge.co/data-ai-implementation.html): Globriddge’s Data and AI service helps growing companies in Pune and across India turn scattered data into one trusted source, live dashboards and AI assistants that answer from the company’s own documents. Work starts with a three-week readiness sprint, a first system usually goes live in six to twelve weeks, and every AI feature is tested on real past cases before customers or staff rely on it.
+- [Intelligent automation](https://globriddge.co/business-automation.html): Globriddge’s Intelligent automation service uses AI-powered workflows to take repeated back-office work off your team: order and invoice entry, document checks, follow-ups, reminders, approvals and routine reports. We measure the hours a process takes before we start, keep a person approving every step that matters, and report the hours saved each month. Most first automations go live within four to eight weeks.
+- [Digital engineering](https://globriddge.co/custom-software.html): Globriddge’s Digital engineering service designs and builds custom software for the part of your business no off-the-shelf product fits: web apps, client and vendor portals, CRMs, internal tools and integrations with accounting, CRM and WhatsApp. You see working versions every two weeks, the software runs in your own cloud account, and you own the source code and data from day one.
+- [Cyber resilience](https://globriddge.co/cybersecurity-compliance.html): Globriddge’s Cyber resilience service helps growing companies and regulated firms in India protect their systems and data: a security review of systems, access and vendors, fixes from sign-in to backups, monitoring, rehearsed incident plans and audit-ready evidence for customers and regulators. We say plainly when a job needs an approved auditor, and we never claim certificates we do not hold.
+- [Technology advisory](https://globriddge.co/cto-as-a-service.html): Globriddge’s Technology advisory service gives growing companies senior technology leadership by the month, without hiring a full-time CTO: a technology roadmap, architecture reviews, vendor and hiring decisions, cost control and technical due diligence for investors. The advisor joins your leadership meetings and is accountable for decisions, not just reports.
+- [Global capability centres](https://globriddge.co/capability-centre-enablement.html): Globriddge’s Global capability centre service helps companies set up, staff and scale their own engineering, data and operations teams in India: entity and office guidance through partners, cloud and security baseline, hiring and onboarding, and delivery practices. We can run the first team for you and hand it over when you are ready.
 
-## Company
-- [Industries](https://globriddge.co/industries.html): manufacturing, distribution, real estate, CA firms, education, pharma, IT companies, finance.
-- [How we work](https://globriddge.co/approach.html): diagnose, build, run, each with its own fixed scope.
+## Company pages
+- [What we do](https://globriddge.co/services.html)
+- [Industries](https://globriddge.co/industries.html)
+- [How we work](https://globriddge.co/approach.html)
 - [About](https://globriddge.co/about.html)
 - [Insights](https://globriddge.co/insights.html)
 - [Careers](https://globriddge.co/careers.html)
+- [Contact](https://globriddge.co/contact.html)
+
+## Optional
+- [Full text for AI assistants](https://globriddge.co/llms-full.txt)

@@ -1,0 +1,372 @@
+# Globriddge
+
+> Globriddge is an AI-led technology services company headquartered in Kharadi, Pune, Maharashtra, India. It helps growing businesses reinvent, grow and lead with data and AI, intelligent automation, digital engineering (custom software) and cyber resilience, plus technology advisory and global capability centre set-up.
+
+- Legal name: Globriddge International Private Limited
+- Address: Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Tukaram Nagar, Kharadi, Pune, Maharashtra 411014, India
+- Phone: +91 88055 55599
+- Website: https://globriddge.co/
+- Serves: Pune, Mumbai, across India and worldwide
+- Industries: manufacturing, distribution, real estate and construction, CA and accounting firms, education, pharma and healthcare, IT and software companies, finance
+- How work runs: a paid diagnostic, a fixed-scope build with one named owner, and a monthly run plan; prices are quoted after the diagnostic
+
+## Services
+- [Data and AI](https://globriddge.co/data-ai-implementation.html): Globriddge’s Data and AI service helps growing companies in Pune and across India turn scattered data into one trusted source, live dashboards and AI assistants that answer from the company’s own documents. Work starts with a three-week readiness sprint, a first system usually goes live in six to twelve weeks, and every AI feature is tested on real past cases before customers or staff rely on it.
+- [Intelligent automation](https://globriddge.co/business-automation.html): Globriddge’s Intelligent automation service uses AI-powered workflows to take repeated back-office work off your team: order and invoice entry, document checks, follow-ups, reminders, approvals and routine reports. We measure the hours a process takes before we start, keep a person approving every step that matters, and report the hours saved each month. Most first automations go live within four to eight weeks.
+- [Digital engineering](https://globriddge.co/custom-software.html): Globriddge’s Digital engineering service designs and builds custom software for the part of your business no off-the-shelf product fits: web apps, client and vendor portals, CRMs, internal tools and integrations with accounting, CRM and WhatsApp. You see working versions every two weeks, the software runs in your own cloud account, and you own the source code and data from day one.
+- [Cyber resilience](https://globriddge.co/cybersecurity-compliance.html): Globriddge’s Cyber resilience service helps growing companies and regulated firms in India protect their systems and data: a security review of systems, access and vendors, fixes from sign-in to backups, monitoring, rehearsed incident plans and audit-ready evidence for customers and regulators. We say plainly when a job needs an approved auditor, and we never claim certificates we do not hold.
+- [Technology advisory](https://globriddge.co/cto-as-a-service.html): Globriddge’s Technology advisory service gives growing companies senior technology leadership by the month, without hiring a full-time CTO: a technology roadmap, architecture reviews, vendor and hiring decisions, cost control and technical due diligence for investors. The advisor joins your leadership meetings and is accountable for decisions, not just reports.
+- [Global capability centres](https://globriddge.co/capability-centre-enablement.html): Globriddge’s Global capability centre service helps companies set up, staff and scale their own engineering, data and operations teams in India: entity and office guidance through partners, cloud and security baseline, hiring and onboarding, and delivery practices. We can run the first team for you and hand it over when you are ready.
+
+## Company pages
+- [What we do](https://globriddge.co/services.html)
+- [Industries](https://globriddge.co/industries.html)
+- [How we work](https://globriddge.co/approach.html)
+- [About](https://globriddge.co/about.html)
+- [Insights](https://globriddge.co/insights.html)
+- [Careers](https://globriddge.co/careers.html)
+- [Contact](https://globriddge.co/contact.html)
+
+## Optional
+- [Full text for AI assistants](https://globriddge.co/llms-full.txt)
+
+---
+
+## Data and AI
+URL: https://globriddge.co/data-ai-implementation.html
+
+Globriddge’s Data and AI service helps growing companies in Pune and across India turn scattered data into one trusted source, live dashboards and AI assistants that answer from the company’s own documents. Work starts with a three-week readiness sprint, a first system usually goes live in six to twelve weeks, and every AI feature is tested on real past cases before customers or staff rely on it.
+
+- **Who it is for:** Owners and managers of small and mid-sized companies whose numbers live in spreadsheets, emails and several disconnected systems.
+- **What you get:** Data pipelines with quality checks, dashboards for the numbers that run the business, and AI assistants grounded in your own documents.
+- **Timeline:** Readiness sprint in 3 weeks; first build in 6–12 weeks; monthly run and improvement after launch.
+- **Where:** Delivered from Kharadi, Pune, for clients in Pune, Mumbai, across India and abroad.
+
+### Where it helps
+- **Manufacturing:** A daily production, stock and dispatch dashboard built from the systems the plant already uses.
+- **Distribution:** Sales, margin and outstanding-payment reports that update every morning without anyone touching a spreadsheet.
+- **Real estate:** A view of enquiries, bookings and collections per project, so sales and accounts work from the same numbers.
+- **CA and accounting firms:** An assistant that finds the right clause, circular or past answer from the firm’s own document library.
+- **Pharma and healthcare:** Batch, quality and distributor data joined into one place, with access logs for every record.
+- **Customer support:** An assistant that answers routine product questions from manuals and policies, and hands anything sensitive to a person.
+
+### Why Globriddge
+- **One source of truth first:** Dashboards and AI are only as good as the data under them, so we fix the data flow before we build on top of it.
+- **Tested before trusted:** Every AI feature is checked against a set of real past questions, and its accuracy is reported every month.
+- **Your environment, your data:** Systems are built inside your own cloud and tools wherever possible; you own the code, data and reports.
+- **Plain-language reporting:** Each month you get a short note on what the system did, what it cost and what we improved.
+
+### Questions
+**Do we need clean data before starting?**
+No. The readiness sprint finds what data you have, what state it is in and what must be fixed first.
+
+**Which AI models do you use?**
+We choose the model after testing on your own examples, and we design the system so the model can be changed later.
+
+**Can the AI assistant make mistakes?**
+Yes, any AI can. That is why we test it on real past cases before launch, show its sources with each answer, and send anything involving money, legal or health matters to a person.
+
+**Will our data be used to train public AI models?**
+No. We use business settings and providers that do not train on your data, and we keep data inside your own accounts wherever possible.
+
+**How long until we see a working dashboard?**
+Most companies see a first working dashboard within the build stage, usually in six to twelve weeks after the readiness sprint.
+
+**What does it cost?**
+Every engagement is quoted after the readiness sprint, once the scope is clear. The sprint itself has its own fixed quote.
+
+**Do you work with companies outside Pune?**
+Yes. Most work is delivered remotely across India and abroad, with on-site visits when a project needs them.
+
+
+## Intelligent automation
+URL: https://globriddge.co/business-automation.html
+
+Globriddge’s Intelligent automation service uses AI-powered workflows to take repeated back-office work off your team: order and invoice entry, document checks, follow-ups, reminders, approvals and routine reports. We measure the hours a process takes before we start, keep a person approving every step that matters, and report the hours saved each month. Most first automations go live within four to eight weeks.
+
+- **Who it is for:** Companies where staff spend hours every week re-typing data, chasing payments or building the same report by hand.
+- **What you get:** Working automations inside the tools you already use, an approval trail for every step, and a monthly report of hours saved.
+- **Timeline:** Process study in 1–2 weeks; first automation live in 4–8 weeks; more processes added month by month.
+- **Where:** Delivered from Kharadi, Pune, for clients in Pune, Mumbai, across India and abroad.
+
+### Where it helps
+- **Order processing:** Orders arriving by email, PDF or WhatsApp are read, checked and entered into your system for a person to approve.
+- **Invoices and payments:** Supplier invoices are matched to orders, and payment reminders go to customers on time, every time.
+- **Real estate sales:** Every enquiry is logged, assigned and followed up automatically, and demand letters are generated on schedule.
+- **CA and accounting firms:** Clients get document reminders automatically, and statements are read into a review sheet instead of typed.
+- **HR and admin:** Onboarding checklists, leave approvals and routine letters run without manual chasing.
+- **Reporting:** The Monday report builds itself from your systems and lands in inboxes before the meeting starts.
+
+### Why Globriddge
+- **Hours measured first:** We time the process before we start, so the saving is a number you can check, not a promise.
+- **People stay in control:** Anything involving money, legal commitments or customers is prepared by software and approved by a person.
+- **Built into your tools:** We connect to the accounting, CRM, email and WhatsApp tools you already use rather than adding another system.
+- **Small first, then scale:** One process goes live and proves itself before the next one starts.
+
+### Questions
+**Which processes should we automate first?**
+Start with work that is frequent, follows the same steps every time and already exists in digital form. The process study ranks your candidates by hours saved and risk.
+
+**Will automation replace our staff?**
+It replaces repetitive typing and chasing, not judgement. Most clients move the time saved into customer work and checking exceptions.
+
+**Do we need to change our software?**
+Usually not. We work with the tools you already use and say plainly if one of them does not allow a safe connection.
+
+**What happens when an automation makes a mistake?**
+Every step is logged, unusual cases are sent to a person, and nothing involving money is completed without approval.
+
+**Can you automate WhatsApp messages?**
+Yes, through the official WhatsApp Business channels, for reminders, confirmations and status updates customers have agreed to receive.
+
+**How is the work priced?**
+The process study has a fixed quote. Each automation is then quoted on its scope, with an optional monthly plan to run and improve it.
+
+**How quickly will we see results?**
+Most first automations go live within four to eight weeks, and the monthly report shows the hours saved from the first month.
+
+
+## Digital engineering
+URL: https://globriddge.co/custom-software.html
+
+Globriddge’s Digital engineering service designs and builds custom software for the part of your business no off-the-shelf product fits: web apps, client and vendor portals, CRMs, internal tools and integrations with accounting, CRM and WhatsApp. You see working versions every two weeks, the software runs in your own cloud account, and you own the source code and data from day one.
+
+- **Who it is for:** Companies whose staff keep side spreadsheets because their software does not fit, or who type the same data into several tools.
+- **What you get:** Working software in your own cloud account, source code and documentation, user roles, an audit log, training and three months of fixes.
+- **Timeline:** Design in 1–2 weeks; build in 4–10 weeks with a working version every two weeks; monthly support after launch.
+- **Where:** Delivered from Kharadi, Pune, for clients in Pune, Mumbai, across India and abroad.
+
+### Where it helps
+- **Real estate developers:** A CRM that tracks each unit from enquiry to possession, with payment schedules and automatic follow-ups.
+- **Distributors:** An order and delivery portal where sales, the warehouse and customers see the same status.
+- **Manufacturers:** An order-to-dispatch app that replaces registers and spreadsheets on the shop floor.
+- **Education:** Admissions, fees, attendance and parent communication in one system staff can actually use.
+- **Professional firms:** Client portals for document collection, approvals and deadline tracking.
+- **Any business:** Integrations that connect accounting, CRM, email and WhatsApp so data is entered once.
+
+### Why Globriddge
+- **You own everything:** The code, data and documentation sit in your accounts. You are never locked in to us.
+- **Working versions early:** Staff use a real version every two weeks, so problems surface while they are cheap to fix.
+- **Designed with the users:** We design screens with the people who will use them, so the software gets used after launch.
+- **Support after launch:** Three months of fixes are included, with a monthly plan for hosting, updates and small changes.
+
+### Questions
+**Who owns the code?**
+You do. The code sits in your account and is handed over with documentation.
+
+**Can it work with our existing software?**
+Usually yes. We connect to accounting, CRM and messaging tools through their official connections, and say plainly when one does not allow it.
+
+**Should we build or buy?**
+Buy for standard needs such as payroll and accounting. Build where your process is what makes you different, or where staff work around their tools every day.
+
+**How long does a custom application take?**
+A focused first version usually takes four to ten weeks after a one-to-two-week design stage.
+
+**Will it work on mobile phones?**
+Yes. Everything we build works in a mobile browser, and we can build a mobile app when the work needs one.
+
+**What if we need changes later?**
+Small changes are covered by the monthly plan. Larger ones are scoped and quoted before work starts.
+
+**How is pricing decided?**
+After the design stage, when screens and scope are agreed, you receive one fixed quote for the build.
+
+
+## Cyber resilience
+URL: https://globriddge.co/cybersecurity-compliance.html
+
+Globriddge’s Cyber resilience service helps growing companies and regulated firms in India protect their systems and data: a security review of systems, access and vendors, fixes from sign-in to backups, monitoring, rehearsed incident plans and audit-ready evidence for customers and regulators. We say plainly when a job needs an approved auditor, and we never claim certificates we do not hold.
+
+- **Who it is for:** Companies with sensitive customer data, firms answering enterprise security questionnaires, and regulated businesses facing new rules.
+- **What you get:** A ranked list of risks and fixes, the fixes themselves, monitoring and tested backups, an evidence folder and a rehearsed one-page incident plan.
+- **Timeline:** Security review in 2–3 weeks; priority fixes in 4–8 weeks; monthly monitoring and evidence upkeep after that.
+- **Where:** Delivered from Kharadi, Pune, for clients in Pune, Mumbai, across India and abroad.
+
+### Where it helps
+- **IT and software companies:** Security evidence ready before a large customer’s questionnaire or audit.
+- **Finance and co-operative banks:** Gap assessment against regulator directions, vendor reviews and incident drills.
+- **CA and accounting firms:** Protection for client data spread across email, laptops and personal phones.
+- **Pharma and healthcare:** Access control, logging and backups for quality and patient-related records.
+- **Manufacturing:** Separation and backups for plant systems so one infected laptop cannot stop production.
+- **Any growing company:** Multi-factor sign-in, automatic updates, tested backups and access removed the day someone leaves.
+
+### Why Globriddge
+- **Basics first:** Most incidents start with a reused password or an unpatched laptop, so we fix the basics before selling anything advanced.
+- **Ranked by risk:** You get a short, ranked list of what matters most, written in plain language for owners as well as IT staff.
+- **Evidence kept ready:** An evidence folder means audits and customer questionnaires take days, not weeks.
+- **Honest limits:** Where a certificate or audit must come from an approved firm, we prepare everything and say so.
+
+### Questions
+**We are a small company. Do we really need this?**
+Small companies are targeted precisely because their basics are weak. A short review usually finds a few high-risk gaps that are cheap to fix.
+
+**Do you provide ISO 27001 or other certificates?**
+Certificates come from accredited bodies. We prepare your policies, controls and evidence so the audit goes smoothly, and we say clearly which steps an auditor must do.
+
+**What is included in the security review?**
+Sign-in and passwords, devices and updates, backups, access rights, email security, cloud settings and the vendors who hold your data.
+
+**Can you help with customer security questionnaires?**
+Yes. We answer them with you and keep an evidence folder so the next one is faster.
+
+**What happens if we are hacked?**
+The incident plan says who is called, who talks to customers and how systems are restored. Monthly clients get our help during an incident.
+
+**Do you monitor systems every day?**
+Monthly plans include monitoring of the alerts that matter, with a person reviewing anything unusual.
+
+**How is it priced?**
+The security review has a fixed quote. Fixes and monitoring are quoted after the review, once the scope is clear.
+
+
+## Technology advisory
+URL: https://globriddge.co/cto-as-a-service.html
+
+Globriddge’s Technology advisory service gives growing companies senior technology leadership by the month, without hiring a full-time CTO: a technology roadmap, architecture reviews, vendor and hiring decisions, cost control and technical due diligence for investors. The advisor joins your leadership meetings and is accountable for decisions, not just reports.
+
+- **Who it is for:** Founders and owners making technology decisions without a senior technology leader, and companies preparing for investment.
+- **What you get:** A written technology roadmap, decisions on vendors and architecture, hiring support and a monthly leadership update.
+- **Timeline:** First assessment and roadmap in 3–4 weeks; then a monthly retainer for as long as it is useful.
+- **Where:** Delivered from Kharadi, Pune, in person in Pune and Mumbai, and remotely across India and abroad.
+
+### Where it helps
+- **Founders without a CTO:** A senior voice in vendor, architecture and hiring decisions before money is committed.
+- **Companies replacing old systems:** A plan for what to keep, replace or connect, with the order and cost of each step.
+- **Investment and due diligence:** Technical due diligence reports that investors and boards can read.
+- **Growing tech teams:** Hiring plans, interview support and engineering practices for a team that is getting bigger.
+- **Cost control:** A review of cloud and software spend with a list of savings and their risk.
+- **AI adoption:** A short list of AI uses worth building, and which to avoid, for your business.
+
+### Why Globriddge
+- **Leadership, not just advice:** The advisor sits in your meetings and owns the decisions they recommend.
+- **Independent of vendors:** We do not take commissions from software vendors, so recommendations stay on your side.
+- **Plain language:** Plans and reports are written for owners and boards, not only engineers.
+- **Flexible commitment:** A monthly retainer you can scale up, down or stop.
+
+### Questions
+**How is this different from hiring a CTO?**
+You get senior judgement for a fraction of a full-time salary, and you can stop or scale it month by month.
+
+**How much time does the advisor spend with us?**
+It is agreed in the retainer, typically a set number of days a month plus availability for urgent decisions.
+
+**Can you help us hire our own CTO later?**
+Yes. Many clients use the advisor to define the role, interview candidates and hand over.
+
+**Do you recommend specific vendors?**
+We compare options on cost, fit and risk, and take no commission from any vendor.
+
+**Can you review our existing software team?**
+Yes. We review practices, code health and delivery, and give a plain-language report with priorities.
+
+**How is it priced?**
+A monthly retainer, quoted after the first assessment when the scope is clear.
+
+
+## Global capability centres
+URL: https://globriddge.co/capability-centre-enablement.html
+
+Globriddge’s Global capability centre service helps companies set up, staff and scale their own engineering, data and operations teams in India: entity and office guidance through partners, cloud and security baseline, hiring and onboarding, and delivery practices. We can run the first team for you and hand it over when you are ready.
+
+- **Who it is for:** International and Indian companies that want their own technology or operations team in India, not an outsourced vendor.
+- **What you get:** A set-up plan, a cloud and security baseline, a hired and onboarded first team, delivery practices and a handover plan.
+- **Timeline:** Plan in 3–4 weeks; first team working in about 3–6 months, depending on roles and hiring.
+- **Where:** Based in Kharadi, Pune, one of India’s major technology hubs, with hiring across India.
+
+### Where it helps
+- **Engineering teams:** A product or platform engineering pod that works as part of your global team.
+- **Data and analytics:** A data engineering and reporting team serving the whole group.
+- **Cybersecurity operations:** A team that monitors, fixes and keeps evidence for group-wide security.
+- **Back-office automation:** A team that automates finance, HR and operations processes across countries.
+- **Build-operate-transfer:** We run the first team, then move people, knowledge and systems to your own entity.
+- **Expanding an existing centre:** Adding new skills or teams to a centre that is already running.
+
+### Why Globriddge
+- **Pune advantage:** Pune offers a deep pool of engineering and data talent and is home to many global capability centres.
+- **Security from day one:** Cloud accounts, access and devices are set up securely before the first person starts.
+- **Your team, your culture:** People are hired for your team and your ways of working, not shared across clients.
+- **Clear handover:** Every set-up has a written plan for moving the team fully to you.
+
+### Questions
+**Why set up a capability centre in Pune?**
+Pune has a large pool of engineering and data talent, strong universities and an established community of global capability centres.
+
+**Do you handle company registration?**
+We guide the process and work with legal and accounting partners who handle registration and compliance.
+
+**How long until the first team is working?**
+Usually three to six months, depending on the roles and how quickly candidates are approved.
+
+**Can you run the team for us at first?**
+Yes. We can run the first team and hand it over when your own entity and leaders are ready.
+
+**How do you keep our data secure?**
+Cloud, device and access controls are set up before hiring, with logging and regular reviews.
+
+**How is it priced?**
+Set-up is quoted after the planning stage; running the team is a monthly fee per team member.
+
+
+## Frequently asked questions
+**What does Globriddge do?**
+Globriddge is an AI-led technology services company. It builds and runs data and AI systems, intelligent automation, custom software and cybersecurity for growing businesses.
+
+**Where is Globriddge based?**
+Globriddge is headquartered at Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Kharadi, Pune, Maharashtra 411014, India. It serves clients in Pune, Mumbai, across India and abroad.
+
+**Which industries does Globriddge work with?**
+Manufacturing, distribution, real estate and construction, CA and accounting firms, education, pharma and healthcare, IT and software companies, and finance.
+
+**How does an engagement with Globriddge work?**
+Every project runs in three stages, each with its own fixed scope and quote: a paid diagnostic, a build with one named owner, and a monthly run plan. You can stop after any stage.
+
+**What does it cost to work with Globriddge?**
+Prices are quoted after the diagnostic, once the scope is clear. The diagnostic itself has a fixed quote.
+
+**How do I contact Globriddge?**
+Call +91 88055 55599 or use the contact form at globriddge.co/contact.html. You receive the scope of a first step within two working days.
+
+## Insight: Where automation pays first in a small company
+URL: https://globriddge.co/insights.html#automation-first
+
+Start with work that is frequent, rule-based and annoying. That is where the hours are.
+
+Most small companies do not need an AI strategy before they need fewer copy-paste jobs. The first wins are almost always the same: re-typing orders into the accounting system, chasing payments, sending the same status update by hand, and building the Monday report from four sheets.
+
+A useful test is to list every task a person repeats more than ten times a week, then ask three questions. Does it follow the same steps each time? Does the data already exist somewhere digital? Would a mistake be caught by a person before it hurt? If the answer is yes to all three, it is a strong first candidate.
+
+Keep a person in the loop for anything involving money, legal commitments or customer complaints. Automation should prepare the work and the person should approve it. Measure the hours before you start so the saving is a number, not a feeling.
+
+## Insight: Build or buy: when custom software is worth it
+URL: https://globriddge.co/insights.html#build-or-buy
+
+Buy for the standard parts of the business. Build for the part that makes you different.
+
+Accounting, payroll and email are solved problems. Buying a well-known product is cheaper and safer than building one. Custom software earns its cost where your process is the reason customers choose you, or where off-the-shelf tools force your team into workarounds every day.
+
+Signs that it is time to build: staff keep side spreadsheets because the system does not fit; three tools need the same data typed in three times; or a customer-facing step is slow because no product handles it the way you do.
+
+Start small. A first version that covers one workflow end to end, used by real staff for a month, teaches more than a long requirements document. Own the code and the data from day one so you are never locked in.
+
+## Insight: Security basics every 50-person company should have
+URL: https://globriddge.co/insights.html#security-basics
+
+Most incidents in small companies start with a reused password or an unpatched laptop, not a sophisticated attack.
+
+Before buying any security product, get the basics in place. Every account that matters uses multi-factor sign-in. Laptops and servers update automatically. Backups run daily, are stored separately and are restored in a test at least once a quarter.
+
+Next, know who has access to what. Remove access the day someone leaves. Give staff only the systems their job needs. Keep a simple list of every vendor that holds your data and what they hold.
+
+Finally, decide in advance what happens when something goes wrong: who is called, who talks to customers, and how systems are restored. A one-page plan rehearsed once a year is worth more than a thick policy nobody has read.
+
+## Insight: From spreadsheets to one dashboard
+URL: https://globriddge.co/insights.html#one-dashboard
+
+A dashboard is only useful if everyone trusts the number on it.
+
+Many owners spend Monday morning reconciling figures that should agree but do not: sales says one number, accounts another. The problem is rarely the chart. It is that the same fact is stored in several places and edited by hand.
+
+The fix is a single source for each fact. Orders come from one system, payments from another, and a small data pipeline joins them every night with checks for missing or odd values. The dashboard simply shows the result.
+
+Pick five numbers the business is run on, agree how each one is calculated, and show them every morning. Add more only when people ask for them. A short dashboard that is checked daily beats a long one that is opened once a month.

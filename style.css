@@ -601,3 +601,23 @@ img.noimg{visibility:hidden}
 .icard ul.pts{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:8px}
 .icard ul.pts li{position:relative;padding-left:22px;font-size:15px;line-height:1.45;color:var(--ink)}
 .icard ul.pts li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+/* service pages: answer-first summary and long-form sections */
+#glance .summary{font-size:clamp(18px,1.5vw,21px);line-height:1.65;color:var(--ink);max-width:68ch}
+dl.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 0}
+dl.facts>div{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+dl.facts dt{font:600 12px/1.2 var(--mono);color:var(--acc-d);text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+dl.facts dd{margin:0;font-size:15.5px;line-height:1.55;color:var(--ink)}
+.upd{margin-top:14px;font:500 13px/1 var(--mono);color:var(--muted)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.use{border:1px solid var(--line);border-radius:18px;padding:20px 22px;background:#fff}
+.use h3{font-size:19px;letter-spacing:-.01em;margin-bottom:8px}
+.use p{font-size:15.5px;line-height:1.55;color:var(--muted)}
+@media (max-width:780px){dl.facts,.uses{grid-template-columns:1fr}}
+.faqw{margin-top:40px;max-width:980px}
+.faqw details{border-top:1.5px solid var(--line);padding:22px 4px}
+.faqw details:last-child{border-bottom:1.5px solid var(--line)}
+.faqw summary{cursor:pointer;font:600 clamp(18px,1.6vw,22px)/1.35 var(--display);letter-spacing:-.01em;list-style:none}
+.faqw summary::-webkit-details-marker{display:none}
+.faqw summary::after{content:"+";float:right;color:var(--acc);font-size:26px;line-height:1}
+.faqw details[open] summary::after{content:"–"}
+.faqw p{margin-top:12px;color:var(--muted);font-size:17px;line-height:1.6;max-width:75ch}
