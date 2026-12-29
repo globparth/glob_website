@@ -24,6 +24,7 @@
 - [How we work](https://globriddge.co/approach.html)
 - [About](https://globriddge.co/about.html)
 - [Insights](https://globriddge.co/insights.html)
+- [Blog](https://globriddge.co/blog/)
 - [Careers](https://globriddge.co/careers.html)
 - [Contact](https://globriddge.co/contact.html)
 
