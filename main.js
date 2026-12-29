@@ -5,7 +5,8 @@ var CONFIG={
   phone:"+91 88055 55599", /* shown on the contact page */
   city:"Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Tukaram Nagar, Kharadi, Pune, Maharashtra 411014",
   hours:"Open until 5 pm",
-  formEndpoint:""      /* a form-collection URL (for example from Formspree) that receives enquiries */
+  formEmail:"sales2@globriddge.com", /* shown only if an enquiry fails to send */
+  formEndpoint:"https://formsubmit.co/ajax/sales2@globriddge.com" /* FormSubmit emails each enquiry to this address; the inbox must confirm once */
 };
 /* REVIEWS: replace with real, permissioned feedback and set demo to false. */
 var REVIEWS=[
@@ -133,10 +134,18 @@ var DEADLINES=[
       f.set('consent','yes');f.set('consent_time',new Date().toISOString());f.set('consent_text',$('label[for="f-ok"]').textContent.trim());
       if(!ok){status.textContent='';return}
       var text='Name: '+name+'\nCompany: '+(f.get('company')||'')+'\nEmail: '+mail+'\nPhone: '+(f.get('phone')||'')+'\nInterest: '+fi.options[fi.selectedIndex].text+'\n\n'+msg;
-      if(CONFIG.formEndpoint){status.textContent='Sending...';
-        fetch(CONFIG.formEndpoint,{method:'POST',body:f,headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw 0;status.innerHTML='';var p=document.createElement('p');p.className='ok';p.textContent='Enquiry sent. We reply within two working days.';status.appendChild(p);form.reset()}).catch(function(){status.textContent='The enquiry did not send. Check your connection and try again.'});return}
-      status.innerHTML='';var p=document.createElement('p');p.textContent=CONFIG.email?'Copy this message and email it to '+CONFIG.email+'.':'Preview mode: this form is not connected yet. Add a form address in main.js to receive enquiries.';
-      var ta=document.createElement('textarea');ta.readOnly=true;ta.value=text;ta.setAttribute('aria-label','Your enquiry text');status.appendChild(p);status.appendChild(ta)})}
+      var note=function(m,copy){status.innerHTML='';var p=document.createElement('p');p.textContent=m;status.appendChild(p);
+        if(copy){var ta=document.createElement('textarea');ta.readOnly=true;ta.value=text;ta.setAttribute('aria-label','Your enquiry text');status.appendChild(ta)}return p};
+      if(!CONFIG.formEndpoint){note('This form is not connected. Copy this message and email it to '+CONFIG.formEmail+'.',true);return}
+      var btn=form.querySelector('button[type="submit"]');if(btn.disabled)return;btn.disabled=true;status.textContent='Sending...';
+      f.delete('consent_box');f.set('interest',fi.options[fi.selectedIndex].text);f.set('_subject','Website enquiry from '+name);f.set('_template','table');
+      var data={};f.forEach(function(v,k){data[k]=v});
+      /* FormSubmit can answer 200 with success "false", so check the body as well as the status */
+      fetch(CONFIG.formEndpoint,{method:'POST',body:JSON.stringify(data),headers:{'Content-Type':'application/json','Accept':'application/json'}})
+        .then(function(r){if(!r.ok)throw 0;return r.json()})
+        .then(function(d){if(String(d.success)!=='true')throw 0;note('Enquiry sent. We reply within two working days.').className='ok';form.reset()})
+        .catch(function(){note('The enquiry did not send. Try again, or copy this message and email it to '+CONFIG.formEmail+'.',true)})
+        .then(function(){btn.disabled=false})})}
 
   /* privacy contact on the notice page */
   var pe=CONFIG.privacyEmail||CONFIG.email;$$('.cfg-pmail').forEach(function(e){e.textContent=pe||'[privacy contact email to be added]'});
