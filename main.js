@@ -142,9 +142,9 @@ var DEADLINES=[
       var data={};f.forEach(function(v,k){data[k]=v});
       /* FormSubmit can answer 200 with success "false", so check the body as well as the status */
       fetch(CONFIG.formEndpoint,{method:'POST',body:JSON.stringify(data),headers:{'Content-Type':'application/json','Accept':'application/json'}})
-        .then(function(r){if(!r.ok)throw 0;return r.json()})
-        .then(function(d){if(String(d.success)!=='true')throw 0;note('Enquiry sent. We reply within two working days.').className='ok';form.reset()})
-        .catch(function(){note('The enquiry did not send. Try again, or copy this message and email it to '+CONFIG.formEmail+'.',true)})
+        .then(function(r){return r.json().catch(function(){return {}}).then(function(d){if(!r.ok)throw new Error(d.message||'the mail service answered with error '+r.status);return d})})
+        .then(function(d){if(String(d.success)!=='true')throw new Error(d.message||'the mail service refused it');note('Enquiry sent. We reply within two working days.').className='ok';form.reset()})
+        .catch(function(e){note('The enquiry did not send. Try again, or copy this message and email it to '+CONFIG.formEmail+'. (Reason: '+String(e&&e.message||'unknown').slice(0,200)+')',true)})
         .then(function(){btn.disabled=false})})}
 
   /* privacy contact on the notice page */
