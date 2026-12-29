@@ -2,7 +2,7 @@
 var CONFIG={
   email:"",            /* shown on the contact page */
   privacyEmail:"",     /* where people send privacy requests and complaints; falls back to email */
-  phone:"+91 88055 55599", /* shown on the contact page */
+  phone:"+91 73851 11767", /* shown on the contact page */
   city:"Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Tukaram Nagar, Kharadi, Pune, Maharashtra 411014",
   hours:"Open until 5 pm",
   formEmail:"sales2@globriddge.com", /* shown only if an enquiry fails to send */
