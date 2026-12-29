@@ -6,7 +6,8 @@ var CONFIG={
   city:"Office No 10, 11th Floor, The Platinum Tower, Old Mundhwa Road, Tukaram Nagar, Kharadi, Pune, Maharashtra 411014",
   hours:"Open until 5 pm",
   formEmail:"sales2@globriddge.com", /* shown only if an enquiry fails to send */
-  formEndpoint:"https://formsubmit.co/ajax/sales2@globriddge.com" /* FormSubmit emails each enquiry to this address; the inbox must confirm once */
+  formEndpoint:"https://api.web3forms.com/submit", /* Web3Forms emails each enquiry to the inbox that owns the key below */
+  formKey:"8d834289-c151-4b03-8b13-e80ddcd58b7b" /* public by design, not a secret */
 };
 /* REVIEWS: replace with real, permissioned feedback and set demo to false. */
 var REVIEWS=[
@@ -138,10 +139,9 @@ var DEADLINES=[
         if(copy){var ta=document.createElement('textarea');ta.readOnly=true;ta.value=text;ta.setAttribute('aria-label','Your enquiry text');status.appendChild(ta)}return p};
       if(!CONFIG.formEndpoint){note('This form is not connected. Copy this message and email it to '+CONFIG.formEmail+'.',true);return}
       var btn=form.querySelector('button[type="submit"]');if(btn.disabled)return;btn.disabled=true;status.textContent='Sending...';
-      f.delete('consent_box');f.set('interest',fi.options[fi.selectedIndex].text);f.set('_subject','Website enquiry from '+name);f.set('_template','table');
-      var data={};f.forEach(function(v,k){data[k]=v});
-      /* FormSubmit can answer 200 with success "false", so check the body as well as the status */
-      fetch(CONFIG.formEndpoint,{method:'POST',body:JSON.stringify(data),headers:{'Content-Type':'application/json','Accept':'application/json'}})
+      f.delete('consent_box');f.set('interest',fi.options[fi.selectedIndex].text);f.set('access_key',CONFIG.formKey);f.set('subject','Website enquiry from '+name);f.set('from_name','Globriddge website');
+      /* check the reply body as well as the status; FormData avoids a CORS preflight */
+      fetch(CONFIG.formEndpoint,{method:'POST',body:f,headers:{'Accept':'application/json'}})
         .then(function(r){return r.json().catch(function(){return {}}).then(function(d){if(!r.ok)throw new Error(d.message||'the mail service answered with error '+r.status);return d})})
         .then(function(d){if(String(d.success)!=='true')throw new Error(d.message||'the mail service refused it');note('Enquiry sent. We reply within two working days.').className='ok';form.reset()})
         .catch(function(e){note('The enquiry did not send. Try again, or copy this message and email it to '+CONFIG.formEmail+'. (Reason: '+String(e&&e.message||'unknown').slice(0,200)+')',true)})
