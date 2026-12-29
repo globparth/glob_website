@@ -25,7 +25,7 @@ for f in glob.glob('tools/posts/*.html'):
     p=dict(l.split(': ',1) for l in h.strip().split('\n')); p.update(slug=os.path.basename(f)[:-5],body=b.strip(),src=[l.split('|') for l in s.strip().split('\n')])
     p['url']=f"{R}/blog/{p['slug']}.html"; p['min']=max(2,round(len(re.sub('<[^>]+>',' ',b).split())/200)); p.setdefault('updated',p['date'])
     assert len(p['desc'])<=165,(p['slug'],len(p['desc'])); posts.append(p)
-posts.sort(key=lambda p:p['slug']); posts.sort(key=lambda p:p['date'],reverse=True)
+posts.sort(key=lambda p:p['slug']); posts.sort(key=lambda p:(p['date'],p.get('time','00:00')),reverse=True)
 def card(p): return f'<a class="icard ins" href="/blog/{p["slug"]}.html"><div class="ph"><img width="1000" height="666" src="{E(pic(p["img"],1000))}" alt="{E(p["alt"])}" loading="lazy" decoding="async"></div><div class="ib"><span class="tagx">{E(p["tag"])}</span><h3>{E(p["title"])}</h3><p>{E(p["desc"])}</p><p class="pdate">{nice(p["date"])} · {p["min"]} min read</p><span class="more">Read {ARR}</span></div></a>'
 os.makedirs('blog',exist_ok=True)
 for p in posts:
@@ -39,7 +39,13 @@ for p in posts:
 d='Plain-language articles on AI, automation, GST software, WhatsApp and data protection for Indian businesses, from the Globriddge team in Pune.'
 t='Blog: AI, Automation and Compliance for Indian Business | Globriddge'
 ld=[ORG,{"@type":"Blog","@id":R+"/blog/#blog","name":"Globriddge blog","url":R+"/blog/","description":d,"inLanguage":"en-IN","publisher":{"@id":ORG["@id"]},"blogPost":[{"@type":"BlogPosting","headline":p['title'],"url":p['url'],"datePublished":p['date']} for p in posts[:20]]},crumbs(("Home",R+"/"),("Blog",R+"/blog/"))]
-open('blog/index.html','w').write(head(t,d,R+'/blog/',R+'/og-image.png','website','',ld)+BODY+f'<main id="main"><section class="phero" style="padding-bottom:0"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Home</a><span>/</span><span>Blog</span></nav><h1 data-words>What changed, and <span class="hl">what to do.</span></h1><p class="lede">{d}</p></div></section><section class="sec" style="padding-top:20px"><div class="wrap"><div class="igrid g4">{"".join(map(card,posts))}</div></div></section>'+HELP+FOOT)
+N=24; pages=[posts[k:k+N] for k in range(0,len(posts),N)] or [[]]
+name=lambda n:'' if n==1 else f'page-{n}.html'
+for f in glob.glob('blog/page-*.html'): os.remove(f)
+for n,ps in enumerate(pages,1):
+    u=R+'/blog/'+name(n); tt=t if n==1 else f'Blog, page {n} | Globriddge'
+    nav='' if len(pages)==1 else '<nav class="pager" aria-label="Blog pages">'+(f'<a href="/blog/{name(n-1)}">Newer posts</a>' if n>1 else '')+f'<span>Page {n} of {len(pages)}</span>'+(f'<a href="/blog/{name(n+1)}">Older posts</a>' if n<len(pages) else '')+'</nav>'
+    open('blog/'+(name(n) or 'index.html'),'w').write(head(tt,d if n==1 else f'{d} Page {n}.',u,R+'/og-image.png','website','',ld)+BODY+f'<main id="main"><section class="phero" style="padding-bottom:0"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Home</a><span>/</span><span>Blog</span></nav><h1 data-words>What changed, and <span class="hl">what to do.</span></h1><p class="lede">{d}</p></div></section><section class="sec" style="padding-top:20px"><div class="wrap"><div class="igrid g4">{"".join(map(card,ps))}</div>{nav}</div></section>'+HELP+FOOT)
 rfc=lambda x:datetime.date.fromisoformat(x).strftime('%a, %d %b %Y 09:00:00 +0530')
 open('blog/feed.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Globriddge blog</title><link>{R}/blog/</link><description>{E(d)}</description><language>en-in</language>'+''.join(f'<item><title>{E(p["title"])}</title><link>{p["url"]}</link><guid>{p["url"]}</guid><pubDate>{rfc(p["date"])}</pubDate><description>{E(p["desc"])}</description></item>' for p in posts[:30])+'</channel></rss>\n')
 s=re.sub(r'  <url><loc>'+re.escape(R)+r'/blog/.*?</url>\n','',open('sitemap.xml').read(),flags=re.S)

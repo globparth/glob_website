@@ -633,3 +633,4 @@ dl.facts dd{margin:0;font-size:15.5px;line-height:1.55;color:var(--ink)}
 .tbl + p,.prose ul + p,.prose p + ul{margin-top:14px}
 .srcs h2{font-size:20px!important}.srcs li{font-size:15px!important}
 @media (max-width:480px){.menu a:not(.btn){padding:12px 16px}}
+.pager{display:flex;gap:18px;align-items:center;margin-top:44px;font-size:16px}.pager a{color:var(--acc-d);text-underline-offset:3px}.pager span{color:var(--muted)}
