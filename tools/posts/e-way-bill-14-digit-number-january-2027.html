@@ -1,0 +1,42 @@
+title: E-way bill numbers are set to grow to 14 digits on 1 January: will your software cope?
+seo: 14-Digit E-Way Bill Number: What to Check | Globriddge
+desc: E-way bill numbers are due to go from 12 to 14 digits on 1 January 2027. Where a longer number can break your dispatch, and a one-hour test to run now.
+tag: LOGISTICS SOFTWARE
+date: 2026-12-30
+time: 08:36
+img: 4277794
+alt: Warehouse worker checking parcels
+service: custom-software.html|Digital engineering
+---
+<section><h2>The short answer</h2>
+<p>From <strong>1 January 2027</strong>, new e-way bill numbers are due to have 14 digits instead of 12. The consolidated e-way bill, which a transporter uses to group several bills for one vehicle, is due to go from 10 digits to 11.</p>
+<p>The reason is simple: so many e-way bills are made that the present series is running out of numbers. The reports we read on the change mention no new tax and no new rule on when a bill is needed. The risk is in your software. Any screen, sheet or label built for exactly 12 digits may reject the new number or cut it short.</p></section>
+<section><h2>What is confirmed and what is not</h2>
+<p>The change comes from GSTN Advisory 687, dated 4 November 2026. Some reports treat the date as final. Others point out that the advisory calls the new formats “proposed”, and one software company’s tracker said there was no final confirmation as of 17 December. We found no notice of a postponement either.</p>
+<p>So prepare for 1 January, but do not switch off the old format. The advisory also does not say how a 12-digit bill made in late December will be treated if the goods are still on the road in January. The safe setting for your software is to <strong>accept both lengths</strong>.</p></section>
+<section><h2>Where the longer number can get stuck</h2>
+<div class="tbl"><table><thead><tr><th>Place</th><th>What can go wrong</th><th>Who fixes it</th></tr></thead><tbody><tr><td>Billing software or ERP</td><td>The field allows only 12 digits, so the bill number is not saved</td><td>Software vendor</td></tr><tr><td>Link between your software and the portal</td><td>A check in the middle rejects the reply as invalid</td><td>Vendor or GST service provider</td></tr><tr><td>Invoice and challan print</td><td>The last two digits fall outside the box</td><td>Whoever designed the print format</td></tr><tr><td>Gate or warehouse entry</td><td>The goods-inward screen refuses a supplier’s number</td><td>Your IT person or vendor</td></tr><tr><td>Excel dispatch register</td><td>The number shows in a short form such as 1.2E+13</td><td>You: set the column to Text</td></tr><tr><td>Transporter’s app or customer’s portal</td><td>Their form will not take your number</td><td>Ask them before you load</td></tr></tbody></table></div>
+<p>Do not overlook the gate. Even if you make few e-way bills yourself, your suppliers’ trucks will arrive with the new numbers.</p></section>
+<section><h2>What a small fault costs: an example</h2>
+<p>Take an imaginary distributor with 40 dispatches a day. Suppose the software will not save the new number, so a clerk writes it by hand on each invoice and types it into a separate sheet. At 3 minutes each, that is 120 minutes, or 2 hours a day. Over 26 working days it becomes 52 hours, before counting any typing mistakes.</p>
+<p>The figures are only for illustration. Put in your own dispatch count to see how urgent this is for you.</p></section>
+<section><h2>A one-hour test for today or tomorrow</h2>
+<ol><li><strong>Ask your vendor one clear question, in writing.</strong> “Does the version we are using accept both 12-digit and 14-digit e-way bill numbers, and 10-digit and 11-digit consolidated numbers?” Ask for the version number too.</li>
+<li><strong>Try a dummy number in a test company.</strong> Type 14 digits into the e-way bill field, save, close and open it again. Count the digits. Do not do this in your live books.</li>
+<li><strong>Print one sample invoice and challan.</strong> Check that all 14 digits can be read.</li>
+<li><strong>Search for the same number.</strong> Use the search box and one report. A number that saves but cannot be found is still a problem.</li>
+<li><strong>Tell the dispatch and gate teams.</strong> For the coming weeks, both lengths may be genuine. Nobody should turn a truck away only because the number looks longer.</li></ol>
+<p>If your vendor says the update is ready, ask whether they have tried it on the government’s test system. Late November release notes were reported to have put the new formats there, though one developer group still saw 12-digit numbers a few days later.</p></section>
+<section><h2>If your software is not ready on the day</h2>
+<p>Make the e-way bill directly on the government portal and keep the printout with the invoice. Copy the full number into a simple sheet, with the column set to Text, along with the invoice number and vehicle number. Do not drop two digits to make the number fit, because a shortened number will not match the real bill.</p>
+<p>When the update arrives, enter the pending numbers and match the sheet against the portal once.</p></section>
+<section><h2>The lesson for your next software</h2>
+<p>Numbers issued by someone else can change length. An e-way bill number is a label, not a quantity, so it should be stored as text with room to spare. It is a good question to put to anyone building or selling you a system.</p>
+<p>E-invoicing has a change on the same date too. If you pay GST under reverse charge, read <a href="/blog/rcm-self-invoice-e-invoicing-january-2027.html">what changes for self-invoices</a>.</p></section>
+<section><h2>A note on advice</h2><p>This is general information, not tax or legal advice. Check the e-way bill portal for the latest notice, and ask your CA how to handle bills that are in transit over the new year.</p></section>
+===
+A2Z Taxcorp: summary of GSTN Advisory 687 on e-way bill number formats|https://a2ztaxcorp.net/gstns-advisory-revision-in-e-way-bill-and-consolidated-e-way-bill-numbering-formats-w-e-f-january-01-2027/
+TaxGuru: business readiness guide for the new e-way bill numbers|https://taxguru.in/goods-and-service-tax/bill-numbers-change-january-2027-business-readiness-guide.html
+CalcGuru: e-way bill numbers go to 14 digits|https://calcguru.in/tax-updates/eway-bill-14-digit-number-format-1-january-2027/
+TranZact: 14-digit e-way bill checklist and status updates|https://letstranzact.ai/blogs/eway-bill-14-digit-number-2027
+TruckGuru: 14-digit e-way bill and software readiness|https://truckguru.co.in/blog/14-digit-e-way-bill-rules-2027/
