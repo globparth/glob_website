@@ -1,0 +1,51 @@
+title: Which customers are late in paying you? Build a report you can read in five minutes
+seo: Overdue Payments Report in Tally or Excel | Globriddge
+desc: A single “total outstanding” figure hides your late payers. How to set up an overdue report in Tally or Excel, and a weekly routine for acting on it.
+tag: DATA AND DASHBOARDS
+date: 2026-12-30
+time: 14:36
+img: 4623082
+alt: Colleagues discussing a project at a table
+service: data-ai-implementation.html|Data and AI
+---
+<section><h2>The short answer</h2>
+<p>Ask for one page that sorts every unpaid bill by <strong>how many days it is past its due date</strong>, with one named person against each late customer. Accountants call this an ageing report. TallyPrime already has one, and Excel can do it with seven columns.</p>
+<p>The report is the easy part. It goes wrong when due dates are missing, or when receipts are not matched to bills. Fix those two things first.</p></section>
+<section><h2>Why the total tells you so little</h2>
+<p>Here is an imaginary distributor with ₹60,00,000 to collect. The figures are made up to show the method.</p>
+<div class="tbl"><table><thead><tr><th>Position today</th><th>Amount</th><th>Share</th></tr></thead><tbody><tr><td>Not yet due</td><td>₹31,00,000</td><td>51.7%</td></tr><tr><td>1 to 30 days late</td><td>₹14,00,000</td><td>23.3%</td></tr><tr><td>31 to 60 days late</td><td>₹8,00,000</td><td>13.3%</td></tr><tr><td>61 to 90 days late</td><td>₹3,00,000</td><td>5.0%</td></tr><tr><td>More than 90 days late</td><td>₹4,00,000</td><td>6.7%</td></tr></tbody></table></div>
+<p>The total suggests one big problem. The table shows that ₹31 lakh needs no chasing yet, and ₹29 lakh does. If the firm borrows at 11% a year to cover that ₹29 lakh, the late money costs it ₹3,19,000 a year in interest.</p></section>
+<section><h2>Count from the due date, not the bill date</h2>
+<p>Suppose you billed a customer on 1 November with 45 days’ credit. On 30 December the bill is 59 days old, but it was due on 16 December. It is only 14 days late.</p>
+<p>A report based on the bill date puts this customer beside someone who had 15 days’ credit and is 44 days late. Your team then calls both in the same tone. Use the due date to decide whom to call. Use the bill date when you want to see how long your cash is locked up overall.</p></section>
+<section><h2>If you use TallyPrime</h2>
+<ol><li><strong>Check that bill-wise entry is on.</strong> It is under F11 (Features). Without it, Tally knows what a customer owes in total but not which bills are unpaid.</li>
+<li><strong>Open the report.</strong> Go to Gateway of Tally, Display More Reports, Statements of Accounts, Outstandings, then Receivables.</li>
+<li><strong>Press F6 for the ageing method.</strong> Choose the due date, and set the day ranges you want, such as 0–30 and 31–60.</li>
+<li><strong>Show only late bills</strong> when you are planning calls. Press Alt+G and choose Overdue Receivables.</li>
+<li><strong>Export or share it.</strong> Alt+E exports the report, and Alt+M sends it by email or WhatsApp.</li></ol>
+<p>Menus can differ between versions, so ask your Tally support person if yours does not match.</p></section>
+<section><h2>If you use Excel</h2>
+<p>Keep one row for each bill, not one for each customer. You need seven columns: customer, bill number, bill date, due date, amount still unpaid, days late, and the person responsible.</p>
+<p>If the due date is in column D, type this in the “days late” column on row 2 and copy it down: <strong>=MAX(0,TODAY()-D2)</strong>. It updates each day and shows zero for bills not yet due. Format that column as a number, not a date. When a bill is fully paid, move its row to a “paid” sheet.</p></section>
+<section><h2>Three mistakes that spoil the report</h2>
+<ul><li><strong>Receipts that are not matched to bills.</strong> A customer sends ₹2,00,000 without saying what it is for, and it is entered “on account”. The old bills still look unpaid, and your team chases someone who has paid. Match receipts every week.</li>
+<li><strong>No credit period recorded.</strong> If the due date is blank, nobody can say what is late. Agree the days in writing and enter them once for each customer.</li>
+<li><strong>Disputed bills mixed with late ones.</strong> A customer holding payment over a short delivery does not need a reminder. He needs an answer. Mark these bills separately.</li></ul></section>
+<section><h2>A fifteen-minute Monday routine</h2>
+<div class="tbl"><table><thead><tr><th>What the report shows</th><th>What to do this week</th></tr></thead><tbody><tr><td>Due in the next 7 days</td><td>Send a polite reminder with the bill attached</td></tr><tr><td>1 to 30 days late</td><td>Accounts calls and notes a promised date</td></tr><tr><td>31 to 60 days late</td><td>The salesperson calls. Agree whether new orders need part payment</td></tr><tr><td>61 to 90 days late</td><td>The owner calls. Decide on further credit</td></tr><tr><td>More than 90 days late</td><td>Send a written demand, and take advice on recovery</td></tr></tbody></table></div>
+<p>Write down each promised date and check it the next Monday. A broken promise tells you more than the number of days. The day ranges are our suggestion, so change them to suit your trade.</p></section>
+<section><h2>What the law gives a small supplier</h2>
+<p>If you are registered on Udyam as a micro or small enterprise, a buyer must pay by the date agreed in writing, and that can be no later than 45 days after accepting the goods or service. With no written agreement, the limit is 15 days. The 2026 changes to the MSME law did not alter these limits.</p>
+<p>Late payment carries compound interest, added monthly, at three times the Reserve Bank’s bank rate. That rate was set at 6.25% on 4 December 2026, so three times is 18.75% a year. On ₹5,00,000 paid three months late, it comes to about ₹23,800. The amount changes if the bank rate does.</p>
+<p>Medium enterprises are outside this rule, and the position of traders is doubtful. Many owners will not want to claim interest from a good customer. Even so, your report should show which bills have crossed the limit.</p></section>
+<section><h2>When is it worth automating?</h2>
+<p>Run the report by hand for four Mondays first. If the figures are right and people act on them, a tool that refreshes the page each morning and sends reminders will save time. If the figures are wrong, automation will only send wrong reminders faster. If you plan to send them on WhatsApp, read <a href="/blog/whatsapp-api-charges-january-2027-india.html">what those messages cost in 2027</a>.</p></section>
+<section><h2>A note on advice</h2><p>This is general information, not legal or tax advice. Before you claim interest or file a complaint about late payment, check with your CA or lawyer whether your business and the bill are covered.</p></section>
+===
+TallyPrime Help: managing receivables and ageing|https://help.tallysolutions.com/tally-prime/accounting-financial-reports/manage-receivables-outstanding-tally
+Tally Solutions: tracking receivables, ageing and reminders|https://tallysolutions.com/business-guides/how-to-track-receivables-aging-and-send-payment-reminders-in-tallyprime/
+Reserve Bank of India: Monetary Policy Statement, 4 December 2026|https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116
+Ministry of MSME (PIB): delayed payments and the 2026 Amendment Act, 28 December 2026|https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355993&reg=48&lang=2
+Legal 500: which parts of the MSMED amendment are in force|https://www.legal500.com/intelligence/india/litigation-mediation-arbitration/msmed-amendment-new-facilitation-council-composition-in-force-from-15-december-mediation-and-recovery-provisions-still-await-notification
+TaxGuru: supplier’s guide to the 45-day payment rule|https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html
