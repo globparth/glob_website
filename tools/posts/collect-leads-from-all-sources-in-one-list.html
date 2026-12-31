@@ -1,0 +1,69 @@
+title: Enquiries come from five places. How do you get them all into one list?
+seo: Collect Leads From All Sources in One List | Globriddge
+desc: Facebook, Google, portals, your website and the phone each keep enquiries separately. How to find the ones you lose, and when Excel is no longer enough.
+tag: CRM AND SALES
+date: 2026-12-31
+time: 14:36
+img: 29267512
+alt: Team in a planning meeting
+service: custom-software.html|Digital engineering
+---
+<section><h2>The short answer</h2>
+<p>Choose one list as the official one. Every enquiry goes into it the same day, with its source, its owner and the next follow-up date. Start with a shared sheet if you are small. Then connect the busiest sources so that they fill the list by themselves.</p>
+<p>Before you buy anything, count what each source sent last month and what reached your sales team. The gap tells you whether you have a problem, and where.</p></section>
+<section><h2>Some enquiries have an expiry date</h2>
+<p>Many owners assume that Facebook or Google will keep their enquiries for ever. They will not.</p>
+<ul><li><strong>Facebook and Instagram forms.</strong> Enquiries can be downloaded for 90 days after the person fills in the form.</li>
+<li><strong>Google Ads forms.</strong> Google says it stores them for 60 days. One of its help pages also says a manual download covers only the last 30 days. Treat 30 days as your limit.</li>
+<li><strong>Portals.</strong> Rules differ, so ask your account manager how far back you can go.</li></ul>
+<p>If your ad agency runs these accounts, ask who downloads the enquiries, how often, and where the files are kept. Do this today if nobody has a clear answer.</p></section>
+<section><h2>Find your gap: a one-hour count</h2>
+<p>Take an imaginary builder who counts one month of enquiries. The second column comes from each source. The third comes from the sales team’s list.</p>
+<div class="tbl"><table><thead><tr><th>Source</th><th>Received</th><th>In the sales list</th><th>Missing</th></tr></thead><tbody><tr><td>Facebook and Instagram forms</td><td>120</td><td>118</td><td>2</td></tr><tr><td>Property portal</td><td>90</td><td>90</td><td>0</td></tr><tr><td>Phone calls and site visits</td><td>60</td><td>41</td><td>19</td></tr><tr><td>Google Ads forms</td><td>40</td><td>22</td><td>18</td></tr><tr><td>Website form</td><td>30</td><td>17</td><td>13</td></tr><tr><td><strong>Total</strong></td><td><strong>340</strong></td><td><strong>288</strong></td><td><strong>52</strong></td></tr></tbody></table></div>
+<p>So 52 of 340 enquiries, about 15%, never reached a salesperson. If this builder spends ₹600 on average to get one enquiry, that is ₹31,200 wasted in a month.</p>
+<p>The table also shows where to begin. The largest source is nearly perfect. The phone, Google and the website lose the most. A new Facebook campaign would not fix that.</p></section>
+<section><h2>Eight columns are enough</h2>
+<p>Long forms do not get filled. Start with these:</p>
+<ol><li>Date and time of the enquiry</li>
+<li>Name</li>
+<li>Mobile number</li>
+<li>Source, chosen from a fixed list</li>
+<li>What they want, in a few words</li>
+<li>Owner: one named person, not “sales team”</li>
+<li>Status: new, contacted, visit or quote, won, lost</li>
+<li>Next follow-up date</li></ol>
+<p>Column 8 does most of the work. An open enquiry with no next date is one that everybody has forgotten.</p></section>
+<section><h2>Catch the same person twice</h2>
+<p>A buyer may fill in your form and also call. Two salespeople then quote two prices. Names are spelt differently, so match on the mobile number.</p>
+<p>Numbers arrive as +91 98…, 098… or with gaps. In Excel, if the mobile number is in C2, put this in a spare column, say J2. It removes spaces and dashes and keeps the last ten digits:</p>
+<p><code>=RIGHT(SUBSTITUTE(<wbr>SUBSTITUTE(C2," ",""),<wbr>"-",""),10)</code></p>
+<p>In the next column, this shows TRUE when the number appears more than once:</p>
+<p><code>=COUNTIF(J:J,J2)&gt;1</code></p>
+<p>Copy both down the sheet. This works for Indian mobile numbers. Landlines and foreign numbers need a manual look.</p></section>
+<section><h2>Three ways to fill the list</h2>
+<div class="tbl"><table><thead><tr><th>Method</th><th>Suits you if</th><th>Watch out for</th></tr></thead><tbody><tr><td>A person copies them in</td><td>You get only a few a day</td><td>Leave, Sundays and typing mistakes</td></tr><tr><td>A ready-made connection to a CRM</td><td>Your sources are common ones</td><td>Monthly fees, and connections that stop quietly</td></tr><tr><td>A connection built for you</td><td>You have an unusual source, or want the enquiry inside your own system</td><td>Someone must maintain it</td></tr></tbody></table></div>
+<p>A CRM is software that keeps customers, enquiries and follow-ups in one place. Meta and Google both let you send form enquiries straight into one. IndiaMART can also push them across in real time. Ask whether your plan includes this. IndiaMART’s older “pull” connection uses a key that can expire if it is not used.</p>
+<p>Copying by hand has a cost too. Suppose someone checks five sources twice a day, at four minutes each. That is 40 minutes a day. Over 26 working days it is 1,040 minutes, or more than 17 hours a month.</p></section>
+<section><h2>Is Excel still enough?</h2>
+<p>These limits are our suggestion, not a rule. Stay with a shared sheet if one or two people handle enquiries and nobody misses follow-ups. Think about a CRM when two or more of these are true:</p>
+<ul><li>Three or more people work on the same enquiries.</li>
+<li>You cannot say today how many follow-ups are overdue.</li>
+<li>When a salesperson leaves, the conversations leave on their phone.</li>
+<li>You pay for ads but cannot say which source brought the last ten orders.</li>
+<li>Anyone in the office can copy the full customer list.</li></ul>
+<p>Moving to a CRM will not repair a bad habit. If nobody updates the sheet, nobody will update the software. Run the eight columns for a month first.</p></section>
+<section><h2>Test it like a customer</h2>
+<p>Connections break without telling you. A password changes, or someone edits a form. On the first Monday of every month, send one test enquiry through each source you control, and make one phone call. Use the name “Test January”.</p>
+<p>Then check three things: did it reach the list, did it get an owner, and how long did the first reply take? A 2011 study in Harvard Business Review found that most companies do not respond to online enquiries nearly fast enough. It is an old study, but you can measure your own speed in a day.</p></section>
+<section><h2>Before you call or store</h2>
+<p>An enquiry does not let you call a person for ever. Our post on <a href="/blog/ai-calling-rules-india-declare-automated-calls.html">calling rules</a> explains how long you have. The list also holds personal details, so limit who can download it, and see our <a href="/blog/dpdp-act-small-business-may-2027.html">data protection checklist</a>. This part is general information, not legal advice. Check your own case with a lawyer.</p></section>
+===
+Google Ads Help: download leads|https://support.google.com/google-ads/answer/10089020?hl=en-GB
+Google Ads Help: about lead form assets|https://support.google.com/google-ads/answer/9423234?hl=en-AU
+Meta for Developers: connecting your CRM to download leads|https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration/crm-integration/1-connecting-your-crm-with-lead-ads
+AiM Digital: download leads data from Meta|https://intercom.help/aim-digital/en/articles/10367838-download-leads-data-from-meta
+LeadEnforce: download or retrieve your leads data from Meta|https://leadenforce.com/blog/download-or-retrieve-your-leads-data-from-meta-practical-guide
+IndiaMART Help: Lead Manager Push API|https://help.indiamart.com/knowledge-base/integration-of-indiamarts-lead-manager-crm-push-api-with-third-party-crms-real-time-push-of-leads
+IndiaMART Help: Lead Manager Pull API|https://help.indiamart.com/knowledge-base/lms-crm-integration-v2
+Refrens Help: IndiaMART API keys|https://refrens.freshdesk.com/support/solutions/articles/44002534154-how-to-generate-pull-api-key-from-indiamart-
+BYU ScholarsArchive: The Short Life of Online Sales Leads (Harvard Business Review, 2011)|https://scholarsarchive.byu.edu/facpub/9711
