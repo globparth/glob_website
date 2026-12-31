@@ -1,0 +1,62 @@
+title: Your Tally backup runs every night. Would it open if the computer died today?
+seo: Tally Backup: How to Set Up and Test It | Globriddge
+desc: A backup nobody has restored is only a hope. How to set up daily Tally backups, keep one copy out of a virus’s reach, and test a restore safely.
+tag: DATA PROTECTION
+date: 2026-12-31
+time: 10:36
+img: 17489156
+alt: Server racks in a data centre
+service: cybersecurity-compliance.html|Cyber resilience
+---
+<section><h2>The short answer</h2>
+<p>Keep three copies of your Tally data besides the one you work on: an automatic daily copy in the office, a copy in the cloud, and a copy on a drive that is <strong>unplugged</strong> when not in use. Then, once a month, restore one of them into an empty folder and check the figures.</p>
+<p>Most offices do the first part and skip the last. They learn that the backup is old or empty on the day they need it.</p></section>
+<section><h2>How often? Count the retyping</h2>
+<p>Take an imaginary trading firm that enters 60 vouchers a day, six days a week, at three minutes each. If the computer dies just before the next backup, this is what the staff must type again.</p>
+<div class="tbl"><table><thead><tr><th>Backup taken</th><th>Entries lost, at worst</th><th>Time to retype</th></tr></thead><tbody><tr><td>Every day</td><td>60</td><td>3 hours</td></tr><tr><td>Every week</td><td>360</td><td>18 hours</td></tr><tr><td>Every month (26 working days)</td><td>1,560</td><td>78 hours</td></tr></tbody></table></div>
+<p>That assumes every paper bill can still be found. Put in your own numbers.</p></section>
+<section><h2>Three copies, and what each one is for</h2>
+<div class="tbl"><table><thead><tr><th>What goes wrong</th><th>Copy on the same computer</th><th>Cloud copy</th><th>Unplugged drive kept elsewhere</th></tr></thead><tbody><tr><td>Someone deletes entries by mistake</td><td>Helps</td><td>Helps</td><td>Helps, but may be a few days old</td></tr><tr><td>The hard disk fails</td><td>Lost too</td><td>Helps</td><td>Helps</td></tr><tr><td>Theft, fire or flood in the office</td><td>Lost too</td><td>Helps</td><td>Helps</td></tr><tr><td>A virus locks the files and asks for money</td><td>Probably locked too</td><td>Helps, if the virus or thief cannot reach the account</td><td>Helps</td></tr></tbody></table></div>
+<p>The last row is why the unplugged drive matters. The US cyber agency CISA warns that many such viruses, called ransomware, look for backups they can reach and delete or lock them. A pen drive left in the computer is within reach.</p>
+<p>India’s own agency, CERT-In, gives small businesses similar advice: a regular schedule, encrypted copies, a mix of off-site and offline storage, and periodic restore tests.</p></section>
+<section><h2>Set up the daily copy in TallyPrime</h2>
+<p>These steps are for Release 7.0 onwards. Older releases have different menus, so ask your Tally support person.</p>
+<ol><li>Press <strong>Alt+Y</strong> (Data), then choose Backup &amp; Restore, then Schedule Backup.</li>
+<li>Set the Backup Data Path. This can be a local drive or TallyDrive, Tally’s own cloud storage.</li>
+<li>Select every company you need, not only the main one.</li>
+<li>Set the frequency to Daily and pick a quiet hour. Nobody can enter data while the backup runs.</li>
+<li>Press <strong>F12</strong> to set the number of restorable versions. The default is 7.</li>
+<li>Save with <strong>Ctrl+A</strong>. Then repeat the steps for the second location, at a different time.</li></ol>
+<p>The computer must be switched on at that hour, though Tally itself can be closed. If your office shuts down at 7 pm, a 9 pm backup will not run. The Schedule Backup report shows failed and pending backups. Have one person read it every Monday.</p>
+<p>Before you rely on TallyDrive, ask your Tally partner how much space your licence includes and what happens if your subscription lapses.</p></section>
+<section><h2>Why seven versions may be too few</h2>
+<p>Suppose a ledger is deleted by mistake on 3 March, and you notice on the morning of 12 March. With a backup every night and seven versions, your copies run from 5 March to 11 March. Every one of them already has the mistake.</p>
+<p>With 30 versions, the oldest is from 10 February, and the clean copy of 2 March is still there. Tally allows up to 366 versions. Thirty is our suggestion. It needs more space, so check first.</p></section>
+<section><h2>The monthly test, without risk to live data</h2>
+<p>One wrong choice here can do harm. If Tally finds a company with the same name in the folder, it offers Skip or Replace. <strong>Replace overwrites the data that is there.</strong> So always restore into a new, empty folder.</p>
+<ol><li>In your live company, note three figures for a month that is closed: the trial balance total, one large customer’s balance, and the closing stock value.</li>
+<li>Create an empty folder, for example “Restore test January”.</li>
+<li>Press Alt+Y, then Backup &amp; Restore, then Restore. Change the <strong>Restore Data Path</strong> to the empty folder.</li>
+<li>Choose the backup by its date and time, and restore it.</li>
+<li>Open the restored company from the test folder. Compare the three figures, and look at the date of the last voucher.</li>
+<li>Write down the date, which copy you tested, the minutes it took and who did it. Close the test company, so that nobody enters bills in it.</li></ol>
+<p>We suggest a closed month because the live books keep moving. Today’s totals will not match last night’s backup even when it is perfect. Test a different copy each month, so that all three are covered every quarter.</p></section>
+<section><h2>What people forget</h2>
+<ul><li><strong>The passwords.</strong> A protected backup is useless without its password. Keep the backup password, the recovery key and any TallyVault password on paper, in a locked place away from that computer.</li>
+<li><strong>Files outside Tally.</strong> Price lists, salary sheets, scanned bills and drawings are not in the Tally backup. Copy them separately.</li>
+<li><strong>Two drives, not one.</strong> Use two external drives in turn. One is always out of the office, and never are both plugged in together.</li>
+<li><strong>Cleaning before restoring.</strong> After a virus attack, disconnect the affected computers and get help first. Restoring on an infected machine can lose the good copy as well.</li></ul>
+<p>Many attacks need no virus at all. See <a href="/blog/supplier-bank-details-changed-email-fraud.html">how to check a supplier’s changed bank details</a> before you pay.</p></section>
+<section><h2>If you are a registered company</h2>
+<p>For companies that keep their books in electronic form, backup is also a legal matter. Since a 2022 change to the Companies (Accounts) Rules, the backup must be kept on servers physically located in India on a <strong>daily</strong> basis.</p>
+<p>Ask your CA whether your present arrangement meets this. An external drive or a cloud account whose location you do not know may not be enough.</p></section>
+<section><h2>A note on advice</h2><p>This is general information, not legal advice. Check the backup rule for company books with your CA or lawyer, and confirm the Tally steps for your release with your Tally partner.</p></section>
+===
+Tally Help: scheduled and manual backup to a local drive|https://help.tallysolutions.com/backup-local/
+Tally Help: backup to TallyDrive|https://help.tallysolutions.com/tallydrive-backup/
+Tally Help: overview of backup and restore, Release 7.0 onwards|https://help.tallysolutions.com/backup-and-restore-in-tallyprime/
+Tally Help: restoring company data|https://help.tallysolutions.com/restore-company-data/
+CERT-In: 15 Elemental Cyber Defense Controls for MSMEs (PDF)|https://it.delhi.gov.in/sites/default/files/IT/generic_multiple_files/elemental_cyber_defense.pdf
+CISA: StopRansomware Guide|https://www.cisa.gov/stopransomware/ransomware-guide
+SCC Online: 2022 change to the Companies (Accounts) Rules|https://www.scconline.com/blog/post/2022/08/16/record-keeping-requirements-modified-vide-companies-accounts-fourth-amendment-rules-2022
+TaxGuru: daily backup of books of account|https://taxguru.in/company-law/companies-daily-backup-books-account-mca.html
