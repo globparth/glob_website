@@ -1,0 +1,53 @@
+title: The computer says 200 pieces. The shelf has 176. How do you find the reason?
+seo: Physical Stock Not Matching Tally? Fix It | Globriddge
+desc: Correcting the number in Tally hides the cause of a stock mismatch. How to count properly, trace the difference, and stop it returning next month.
+tag: STOCK AND INVENTORY
+date: 2027-01-01
+time: 08:36
+img: 4277794
+alt: Warehouse worker checking parcels
+service: custom-software.html|Digital engineering
+---
+<section><h2>The short answer</h2>
+<p>Do not correct the number first. Recount the item, then check the paperwork that should have moved it: goods received, goods sent, returns, and material issued to production. Change the stock in your software only after you have written down a reason.</p>
+<p>Then stop relying on one big count a year. Count a few items every working day, costliest first. A mistake from last week can be traced. One from last April usually cannot.</p></section>
+<section><h2>What the total hides: an example</h2>
+<p>This imaginary hardware distributor counted five items. All figures are made up.</p>
+<div class="tbl"><table><thead><tr><th>Item</th><th>In books</th><th>Counted</th><th>Cost each</th><th>Value of gap</th></tr></thead><tbody><tr><td>Ball valve, 1 inch</td><td>200</td><td>176</td><td>₹450</td><td>−&#8288;₹10,800</td></tr><tr><td>Ball valve, ¾ inch</td><td>150</td><td>174</td><td>₹320</td><td>+₹7,680</td></tr><tr><td>Pipe clamps, box</td><td>500</td><td>488</td><td>₹90</td><td>−&#8288;₹1,080</td></tr><tr><td>Pressure gauge</td><td>40</td><td>40</td><td>₹850</td><td>₹0</td></tr><tr><td>Hose roll</td><td>60</td><td>54</td><td>₹1,400</td><td>−&#8288;₹8,400</td></tr></tbody></table></div>
+<p>The books show stock worth ₹3,01,000. The net shortage is ₹12,600, or about 4%. That sounds bearable. But add up every gap, ignoring plus and minus, and it is ₹27,960, or about 9%. Only one item in five was right.</p>
+<p>Now look at the two valves. One is short by 24 and the other is over by 24. That is probably not theft. It suggests that 1-inch valves were sent but the ¾-inch size was billed. If so, the customer was also charged too little. Correcting both numbers quietly would have buried that.</p></section>
+<section><h2>Read the pattern before you blame anyone</h2>
+<div class="tbl"><table><thead><tr><th>What you see</th><th>Check this first</th></tr></thead><tbody><tr><td>One item short, a similar one over by the same number</td><td>Wrong size or code picked on a bill</td></tr><tr><td>The gap is an exact multiple of a pack</td><td>Boxes entered as pieces, or the reverse</td></tr><tr><td>More on the shelf than in the books</td><td>Goods received but not yet entered, or a return nobody recorded</td></tr><tr><td>Software shows a minus quantity</td><td>Sale entered before the purchase</td></tr><tr><td>Raw material always short by a little</td><td>Scrap and rework not recorded, or an old material list for the product</td></tr><tr><td>Small, costly items short again and again</td><td>Who can enter the store, and who signs for issues</td></tr><tr><td>Short in one place, over in another</td><td>Transfer between godowns not entered</td></tr></tbody></table></div>
+<p>These are starting points, not proof. Look at the last ten entries for the item before you speak to anyone.</p></section>
+<section><h2>Count so that you can trust the count</h2>
+<ol><li><strong>Fix a cut-off.</strong> Enter every receipt and dispatch up to, say, 8 am. Then hold movement of the chosen items until the count is over.</li>
+<li><strong>Set aside what is not yours to count.</strong> Keep billed goods awaiting pickup, customers’ material and rejected pieces apart.</li>
+<li><strong>Hide the book quantity.</strong> Give the counter only the item name, location and unit. People who can see “200” tend to find 200.</li>
+<li><strong>Use a second person for recounts.</strong> The storekeeper should not be the only one checking the store.</li>
+<li><strong>Write a reason beside every gap.</strong> “Not found” is an acceptable reason. A blank is not.</li></ol>
+<p>Remember goods lying with job workers and transporters. They may be in your books but not on your shelf.</p></section>
+<section><h2>A few items a day, not everything in March</h2>
+<p>Stock teams call this cycle counting. You sort items by value and count the costly ones more often. The intervals below are our suggestion for a firm with 300 items.</p>
+<div class="tbl"><table><thead><tr><th>Group</th><th>Items</th><th>Count each one</th><th>Counts a month</th></tr></thead><tbody><tr><td>A: most of your money</td><td>30</td><td>Every month</td><td>30</td></tr><tr><td>B: middle value</td><td>90</td><td>Every three months</td><td>30</td></tr><tr><td>C: low value</td><td>180</td><td>Every six months</td><td>30</td></tr></tbody></table></div>
+<p>That is 90 counts a month. Over 26 working days, it is three or four items a day. Set a limit for action too. Distributors and manufacturers often allow a gap of 2% to 5%, depending on the item’s value. For your costliest items, you may want no gap at all.</p></section>
+<section><h2>Correcting the figure in TallyPrime</h2>
+<p>When you know the reason, fix the original entry if you can. A wrong item on a bill needs the bill corrected, and your accountant should decide how. Use a stock adjustment only for what is left.</p>
+<p>Tally has a Physical Stock voucher for this. Press <strong>Alt+G</strong>, choose Create Voucher, then press <strong>Ctrl+F7</strong>. Enter the item, the godown and the quantity you counted. Tally then adjusts the book quantity to match your count. The Physical Stock Register lists all such entries.</p>
+<p>Older Tally help pages also describe a setting that makes the software ignore these differences. If the stock does not change after you save, ask your support person about it. <a href="/blog/tally-backup-restore-test.html">Take a backup</a> before entering a large count.</p></section>
+<section><h2>Tell your accountant about shortages</h2>
+<ul><li><strong>GST.</strong> Input tax credit is the GST on purchases that you set off against GST on sales. The law blocks it on goods that are lost, stolen, destroyed or written off. So writing off a real shortage may mean giving back some credit. A simple entry mistake is a different matter, which is one more reason to record the cause.</li>
+<li><strong>Audit.</strong> Where the company audit order known as CARO applies, the auditor must report stock gaps of 10% or more in any class of stock. Some small private companies are exempt.</li>
+<li><strong>Bank limits.</strong> In companies under the same order, if working capital limits secured on current assets crossed ₹5 crore, the auditor also compares your quarterly statements to the bank with your books.</li></ul></section>
+<section><h2>Do you need barcodes or new software?</h2>
+<p>Not yet, perhaps. Count for four weeks and add up the reasons. If most gaps come from late entries, a scanner will not help unless someone scans on time. If they come from wrong codes and sizes, barcodes are worth testing on one shelf. If stock moves through several godowns or production stages that your software cannot record, then look at changing the system.</p></section>
+<section><h2>A note on advice</h2><p>This is general information, not tax or legal advice. Ask your CA how to treat a shortage in your books and GST returns before you write it off.</p></section>
+===
+TallyPrime Help: update physical stock|https://help.tallysolutions.com/physical-stock/
+Tally Help: Physical Stock voucher in older versions|https://help.tallysolutions.com/docs/te9rel66/Voucher_Entry/Inventory_Vouchers/PSV.htm
+QuickBooks: cycle counting and tolerance limits|https://quickbooks.intuit.com/r/midsize-business/cycle-count/
+NetSuite: cycle count and physical count compared|https://www.netsuite.com/portal/resource/articles/inventory-management/cycle-count-vs-physical-count.shtml
+Scandit: guide to cycle counting|https://www.scandit.com/resources/guides/what-is-cycle-counting/
+GST Council: advance ruling on goods lost in transit, quoting section 17(5)(h)|https://www.gstcouncil.gov.in/sites/default/files/AAR/10_inox_air_compressed.pdf
+TaxGuru: GST credit on lost and damaged goods|https://taxguru.in/goods-and-service-tax/gst-itc-reversal-fire-theft-damaged-goods.html
+KPMG in India: CARO 2020 reporting|https://assets.kpmg.com/content/dam/kpmg/in/pdf/2022/03/caro-2020-enhanced-reporting.pdf
+TaxGuru: which companies CARO 2020 covers|https://taxguru.in/corporate-law/caro-2020-applicability-companies-covered-exemptions-reporting-requirements.html
