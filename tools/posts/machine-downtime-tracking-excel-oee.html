@@ -1,0 +1,55 @@
+title: Your machine ran all day. So where did a third of the output go?
+seo: Machine Downtime Tracking in Excel: OEE Guide | Globriddge
+desc: A busy machine can still lose hours to waiting, slow running and rejects. How to measure it with one paper sheet and Excel, before you pay for sensors.
+tag: DATA AND DASHBOARDS
+date: 2027-01-01
+time: 18:36
+img: 28806603
+alt: Workers on a factory floor
+service: data-ai-implementation.html|Data and AI
+---
+<section><h2>The short answer</h2>
+<p>Pick your busiest machine. For two weeks, have the operator write down <strong>every stop, its length and its reason</strong>, along with pieces made and pieces accepted. Then compare good pieces with what the machine could have made in the same time.</p>
+<p>Factories call this percentage OEE, short for overall equipment effectiveness. You need paper, a clock and a small Excel sheet to begin. The percentage tells you how much you are losing. The list of reasons tells you what to fix, so it matters more.</p></section>
+<section><h2>One shift, worked out</h2>
+<p>Here is an imaginary press. All figures are made up. The shift has 480 working minutes after breaks. At its best steady speed, the press makes one piece every 30 seconds, so it could make 960 pieces.</p>
+<p>That day it stopped for 96 minutes in total. It made 672 pieces, and 24 were rejected. So there were 648 good ones.</p>
+<div class="tbl"><table><thead><tr><th>Question</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>How much of the time did it run? (availability)</td><td>384 ÷ 480 minutes</td><td>80%</td></tr><tr><td>While running, was it at full speed? (performance)</td><td>672 ÷ 768 possible pieces</td><td>87.5%</td></tr><tr><td>How many pieces were good? (quality)</td><td>648 ÷ 672</td><td>96.4%</td></tr><tr><td><strong>All three together (OEE)</strong></td><td>648 ÷ 960</td><td><strong>67.5%</strong></td></tr></tbody></table></div>
+<p>Together, these losses cost 312 good pieces in one shift. In minutes, 96 went to stops, 48 to slow running and tiny pauses, and 12 to making rejects.</p></section>
+<section><h2>The sheet beside the machine</h2>
+<p>Give the operator four columns: stopped at, started again at, reason, and initials. At the end of the shift, the supervisor adds pieces made and pieces accepted.</p>
+<p>Print the reasons at the top so that everyone uses the same words. Six to eight are enough to start:</p>
+<ul><li>Changing the die, tool or job</li><li>Waiting for material</li><li>Waiting for a quality check or approval</li><li>No operator</li><li>Breakdown</li><li>Power or air supply</li><li>Other (write two words)</li></ul>
+<p>Ask for what the operator can see, such as “no material”, not who caused it.</p>
+<p>Tell the team clearly that the sheet is for finding delays, not for cutting anyone’s pay. If people expect blame, you will get a neat sheet and wrong numbers.</p></section>
+<section><h2>The Excel formula</h2>
+<p>Use one row per shift, with these columns:</p>
+<div class="tbl"><table><thead><tr><th>Column</th><th>What goes in it</th><th>Example</th></tr></thead><tbody><tr><td>A</td><td>Date and shift</td><td>4 Jan, day</td></tr><tr><td>B</td><td>Planned minutes, without breaks</td><td>480</td></tr><tr><td>C</td><td>Minutes stopped</td><td>96</td></tr><tr><td>D</td><td>Best seconds per piece</td><td>30</td></tr><tr><td>E</td><td>Pieces made</td><td>672</td></tr><tr><td>F</td><td>Good pieces</td><td>648</td></tr></tbody></table></div>
+<p>In column G, type <strong>=F2*D2/60/B2</strong> and format it as a percentage. It gives 67.5%.</p>
+<p>Keep the stops on a second sheet, one row for each stop, and total the minutes by reason. Excel’s PivotTable tool can do this.</p></section>
+<section><h2>What a week of reasons can show</h2>
+<p>Suppose the same press runs six shifts and loses 576 minutes to stops. Shares are rounded.</p>
+<div class="tbl"><table><thead><tr><th>Reason</th><th>Minutes</th><th>Share</th><th>Who can fix it</th></tr></thead><tbody><tr><td>Changing die or job</td><td>215</td><td>37%</td><td>Production planning</td></tr><tr><td>Waiting for material</td><td>160</td><td>28%</td><td>Stores</td></tr><tr><td>Breakdown</td><td>95</td><td>16%</td><td>Maintenance</td></tr><tr><td>No operator</td><td>66</td><td>11%</td><td>Supervisor</td></tr><tr><td>Waiting for quality check</td><td>40</td><td>7%</td><td>Quality</td></tr></tbody></table></div>
+<p>The breakdown is probably what everyone remembers. But changeovers and waiting for material took 375 minutes, almost four times as much. A new machine would wait for material too.</p>
+<p>Say the stores team halves the material wait. That returns 80 minutes a week. At the press’s usual speed and reject rate, it means about 135 more good pieces. If each piece leaves ₹40 after material cost, that is about ₹5,400 a week. It is real money only if you have orders for those pieces.</p></section>
+<section><h2>Four ways the number can mislead you</h2>
+<ul><li><strong>The best speed is set too low.</strong> If performance goes above 100%, your “best” speed is not the best. Time a good run yourself and correct it.</li>
+<li><strong>The rules keep changing.</strong> Some guides leave breaks out of planned time, as we did. Others count them as lost time. Either can work, but pick one and keep to it. Count changeovers as stops, or you will hide a large loss.</li>
+<li><strong>Different machines are ranked against each other.</strong> A press with ten job changes a day cannot match one that runs a single part all week. Compare each machine with its own last month.</li>
+<li><strong>The score becomes the goal.</strong> Making pieces nobody ordered improves the percentage and fills your godown.</li></ul>
+<p>You may hear that 85% is “world class”. It is a common figure, but it is disputed and may not suit your work. One widely used guide says about 60% is typical, and 40% is not unusual for a factory that has just begun measuring.</p></section>
+<section><h2>When are sensors worth paying for?</h2>
+<p>Paper has a real weakness: people rarely note short stops. In our example, those are hidden inside the 48 “slow” minutes. Stand near the machine with a stopwatch for one hour and compare your list with the operator’s.</p>
+<div class="tbl"><table><thead><tr><th>What you find</th><th>What to do</th></tr></thead><tbody><tr><td>A few long stops explain most of the loss</td><td>Stay with paper and fix those first</td></tr><tr><td>Many short stops are missing from the sheet</td><td>Try a sensor or counter on that one machine</td></tr><tr><td>Sheets are filled in from memory at shift end</td><td>Fix the habit, or try a tablet with reason buttons</td></tr><tr><td>Nobody has acted on the last two weeks of data</td><td>Do not buy anything yet</td></tr></tbody></table></div>
+<p>A sensor can tell you that the machine stopped. It usually cannot tell you that the material was late. Someone must still give the reason, so ask any seller to show you how the operator enters it.</p></section>
+<section><h2>Ten minutes a day keeps it alive</h2>
+<p>Each morning, the supervisor should read out yesterday’s biggest reason and name one person to act on it. Each Saturday, look at the weekly total. Add a second machine only when the first sheet is filled in properly without reminders.</p>
+<p>If material delays top your list, the cause may be wrong stock figures. Our guide to <a href="/blog/physical-stock-not-matching-tally.html">stock that does not match Tally</a> is a good next step.</p></section>
+===
+OEE.com: how to calculate OEE|https://www.oee.com/calculating-oee/
+Lean Production: OEE, typical scores and losses|https://leanproduction.com/oee
+Automation World: a practical guide to calculating OEE|https://www.automationworld.com/article/topics/oee/how-calculate-overall-equipment-effectiveness-practical-guide
+Wikipedia: overall equipment effectiveness and its limits|https://en.wikipedia.org/wiki/Overall_equipment_effectiveness
+Vorne: tracking machine downtime and choosing reasons|https://vorne.com/learn/downtime/machine-downtime-tracking-and-reporting
+Fabrico: manual and automatic downtime tracking compared|https://www.fabrico.io/blog/downtime-tracking-manual-vs-automatic/
+Evocon: what operators know that machine signals do not|https://evocon.com/articles/identifying-reasons-for-downtime-plcs-vs-operators/
