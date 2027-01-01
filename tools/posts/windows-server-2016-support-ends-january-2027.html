@@ -1,0 +1,59 @@
+title: Is your office server running Windows Server 2016? Its security fixes stop on 12 January
+seo: Windows Server 2016 Support Ends: What to Do | Globriddge
+desc: Microsoft ends support for Windows Server 2016 on 12 January 2027. How to check yours, what extra time costs, and what to do first if you cannot move yet.
+tag: CYBERSECURITY
+date: 2027-01-01
+time: 12:36
+img: 37730211
+alt: Server rack with blue lighting in a data centre
+service: cybersecurity-compliance.html|Cyber resilience
+---
+<section><h2>The short answer</h2>
+<p>Microsoft ends support for Windows Server 2016 on <strong>12 January 2027</strong>. The server will not switch off. But after that date, new security holes in it will not be fixed unless you pay for extra cover, and not every licence qualifies.</p>
+<p>Eleven days is too short to replace a server safely. Use them to find out what you have, take a backup you have tested, and close any access from the internet. Then move on a planned date.</p></section>
+<section><h2>Find out which version you have</h2>
+<p>The server is the computer that others in the office connect to for Tally, shared folders, attendance or ERP. Ask whoever looks after it to do this on each one:</p>
+<ol><li>Press the <strong>Windows key and R</strong> together.</li>
+<li>Type <strong>winver</strong> and press Enter.</li>
+<li>Send you a photo of the box that opens.</li></ol>
+<p>If it says Windows Server 2016, this post is for you. If it shows an older version, treat it as more urgent.</p>
+<p>Ask one more question: does any software on it use <strong>SQL Server 2016</strong>? That is Microsoft’s database program, and many business packages keep their data in it. Its support ended earlier, on 14 July 2026.</p></section>
+<section><h2>“But Tally still opens”</h2>
+<p>It will. Tally’s help page says TallyPrime runs on Windows Server 2008 R2 or above, which includes versions far older than yours. So the software works, but that does not make the computer underneath safe.</p>
+<p>A server also matters more than one laptop. If an attacker gets into it, the accounts, shared files and backups of the whole office may be within reach.</p></section>
+<section><h2>Your four choices</h2>
+<div class="tbl"><table><thead><tr><th>Choice</th><th>Suits you when</th><th>Watch for</th></tr></thead><tbody><tr><td>Upgrade Windows on the same machine</td><td>The hardware is healthy and your software vendors agree</td><td>You need a new licence. Some server functions cannot be upgraded this way</td></tr><tr><td>Move to a new server</td><td>The machine is old or already slow</td><td>Keep the old one untouched until the new one is proven</td></tr><tr><td>Move the work to an online service</td><td>It is mainly shared files or email</td><td>A monthly bill, and you depend on your internet line</td></tr><tr><td>Pay Microsoft for extra security updates</td><td>One important program cannot move yet</td><td>It buys time only, and your licence must qualify</td></tr></tbody></table></div>
+<p>There is a fifth: switch it off. You may be running an old server for one report nobody opens.</p>
+<p>Microsoft allows a direct upgrade from Windows Server 2016 to 2025, the version it recommends. Still, ask each software vendor to confirm <strong>in writing</strong> that your release works on it. Ask your IT supplier whether the quote includes both the server licence and the user access licences.</p></section>
+<section><h2>What extra time costs</h2>
+<p>Microsoft calls this Extended Security Updates. It covers fixes rated Critical or Important, for up to three years from 13 January 2027.</p>
+<p>Two specialist guides put the price for the Standard edition at about <strong>$5.21 per core a month</strong>. A core is one working unit of the processor. You pay for at least 16 cores on a physical server, or 8 on a virtual one, which is a server that runs as software inside a bigger machine.</p>
+<div class="tbl"><table><thead><tr><th>Standard edition</th><th>A month</th><th>A year</th><th>A year in rupees*</th></tr></thead><tbody><tr><td>One virtual server, 8 cores</td><td>$41.68</td><td>About $500</td><td>About ₹47,500</td></tr><tr><td>One physical server, 16 cores</td><td>$83.36</td><td>About $1,000</td><td>About ₹95,000</td></tr></tbody></table></div>
+<p>*We used ₹95 to the dollar only to show the arithmetic. It is not today’s rate. Taxes are extra, and the price may change in later years.</p>
+<p><strong>Check the licence before you budget for this.</strong> To buy through Azure, Microsoft’s online service, you must declare that your server licence has Software Assurance, a paid add-on, or is supplied through a hosting company. If Windows came with the machine, you may have neither. Microsoft lists only the Standard and Datacenter editions for this cover.</p>
+<p>Moving the same old server to Microsoft’s cloud is not a free way round. Microsoft describes the 2016 updates there as a paid offering too.</p>
+<p>Ask your supplier what happens if you join late. One guide says you are billed back to 13 January. We did not find this on the Microsoft page we read, so get the answer in writing.</p></section>
+<section><h2>An example: three servers, three answers</h2>
+<p>An imaginary parts maker has three physical servers on Windows Server 2016, each with 16 cores.</p>
+<ul><li><strong>Server A</strong> runs Tally and shared folders. It moves to a new machine in February.</li>
+<li><strong>Server B</strong> runs a production program whose vendor needs six months to update it. It gets the paid cover, if the licence qualifies.</li>
+<li><strong>Server C</strong> holds reports from an old system. The reports are exported, checked and backed up, and it is switched off.</li></ul>
+<p>Covering all three for a year would cost about $3,000. Covering only B costs about $1,000. So ask what each server is for before asking for a quote.</p></section>
+<section><h2>What to do, in order</h2>
+<div class="tbl"><table><thead><tr><th>By when</th><th>Job</th></tr></thead><tbody><tr><td>This week</td><td>List every server, its version, what runs on it and who uses it</td></tr><tr><td>This week</td><td>Ask if anyone, including a vendor, logs in from outside. Close direct access from the internet</td></tr><tr><td>Before 12 January</td><td>Back up and <a href="/blog/tally-backup-restore-test.html">test that the backup opens</a>. Keep one copy unplugged</td></tr><tr><td>Soon after 12 January</td><td>Install the last regular updates and confirm they went in</td></tr><tr><td>By 31 January</td><td>Get written answers from software vendors, and a choice for each server</td></tr><tr><td>February and March</td><td>Move one server at a time, on a weekly off, with a way back</td></tr></tbody></table></div>
+<p>Avoid the last days of March if accounts run on the server.</p></section>
+<section><h2>If one server cannot move and does not qualify</h2>
+<p>Reduce what can reach it. These steps lower the risk but do not replace security fixes:</p>
+<ul><li>Block its internet access, both in and out, unless the program truly needs it.</li>
+<li>Let only the computers that use it connect to it.</li>
+<li>Do not use it for email or browsing.</li>
+<li>Give each person a separate login, and remove those of people who have left.</li>
+<li>Write down the date it will be retired, and one person responsible for it.</li></ul></section>
+===
+Microsoft Learn: Windows Server 2016 Extended Security Updates|https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-windows-server-2016
+Microsoft: planning ahead for Windows Server 2016 end of support|https://www.microsoft.com/en-us/windows-server/blog/2026/02/25/planning-ahead-for-windows-server-2016-end-of-support/
+Microsoft Learn: Windows Server upgrade paths|https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate
+Microsoft: SQL Server 2016 end of support|https://www.microsoft.com/en-us/sql-server/blog/2026/07/14/sql-server-2016-end-of-support-is-here-plan-your-next-steps/
+WharfCloud: price and licence rules for extra updates|https://wharfcloud.co.uk/guides/windows-server-2016-extended-security-updates
+Jimber: Windows Server 2016 costs and checklist|https://jimber.io/blog/windows-server-2016-end-of-support-checklist/
+Tally Help: recommended system configuration for TallyPrime|https://help.tallysolutions.com/recommended-system-configuration-for-tallyprime/
