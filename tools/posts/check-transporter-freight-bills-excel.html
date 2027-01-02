@@ -1,0 +1,60 @@
+title: Is your transporter’s bill right? How to check freight charges in Excel
+seo: How to Check Transporter Freight Bills | Globriddge
+desc: A wrong weight, a changed fuel rate or a bill sent twice can slip through easily. How to check transport bills against your agreed rates with one Excel sheet.
+tag: LOGISTICS AND TRANSPORT
+date: 2027-01-02
+time: 10:36
+img: 4483610
+alt: Warehouse shelves with boxes
+service: business-automation.html|Intelligent automation
+---
+<section><h2>The short answer</h2>
+<p>Work out what each consignment should cost before you look at what the transporter has billed. You need three things: your agreed rate sheet, your own record of weight and box sizes, and one Excel row for each docket. A docket is the transporter’s receipt for a consignment, also called an LR.</p>
+<p>Then look only at the rows where the two figures differ. Most of the checking is about four things: the weight, the fuel charge, the extra charges, and whether the same docket was billed twice.</p></section>
+<section><h2>The biggest surprise: weight you did not load</h2>
+<p>Transporters charge for space as well as weight. They turn the size of a box into a “volumetric weight” and bill you on whichever is higher, that or the scale weight. But they do not all use the same formula.</p>
+<p>Take a box that is 50 cm on each side and weighs 20 kg on the scale. These three formulas are all published by carriers or shipping guides in India. The ₹12 rate is only an example.</p>
+<div class="tbl"><table><thead><tr><th>Formula (sizes in cm)</th><th>Billed weight</th><th>Freight at ₹12 a kg</th></tr></thead><tbody><tr><td>L × B × H ÷ 5,000</td><td>25 kg</td><td>₹300</td></tr><tr><td>L × B × H ÷ 4,500</td><td>27.8 kg</td><td>₹334</td></tr><tr><td>L × B × H ÷ 27,000 × 10</td><td>46.3 kg</td><td>₹556</td></tr></tbody></table></div>
+<p>The last one is usually written as “1 CFT = 10 kg”, where CFT means cubic foot. The box and the rate are the same, yet the freight is 85% more than in the first row. So a lower rate per kilo is not always the cheaper offer. If your agreement does not state the formula, get it in writing first.</p></section>
+<section><h2>Put the agreed rates on one page</h2>
+<p>Collect these for each transporter:</p>
+<ul><li>Rate per kilo for each destination or zone</li>
+<li>Volumetric formula, and how weights are rounded</li>
+<li>Minimum weight or minimum bill for each docket</li>
+<li>Docket charge</li>
+<li>Fuel surcharge, the diesel price it is tied to, and how often it changes</li>
+<li>Extra charge for remote places, and the list of those places</li>
+<li>Loading, unloading and waiting charges</li>
+<li>Risk charge on the value of the goods, and what it covers</li></ul>
+<p>Read the fuel line with care. One carrier’s published tariff starts the fuel surcharge at 103%, and a guide to another carrier lists 76%. At that level, fuel matters as much as the basic rate.</p></section>
+<section><h2>One consignment, checked line by line</h2>
+<p>This is an imaginary example. A factory sends six cartons, each 60 × 50 × 40 cm. They weigh 150 kg in all. The agreed formula is ÷ 4,500, which gives 160 kg for the six. That is higher than 150, so 160 kg is the correct billing weight.</p>
+<div class="tbl"><table><thead><tr><th>Line</th><th>As agreed</th><th>As billed</th><th>Difference</th></tr></thead><tbody><tr><td>Freight at ₹12 a kg</td><td>160 kg: ₹1,920</td><td>180 kg: ₹2,160</td><td>₹240</td></tr><tr><td>Fuel surcharge</td><td>40%: ₹768</td><td>45%: ₹972</td><td>₹204</td></tr><tr><td>Docket charge</td><td>₹100</td><td>₹100</td><td>₹0</td></tr><tr><td>Remote area charge</td><td>Not on the list: ₹0</td><td>₹500</td><td>₹500</td></tr><tr><td><strong>Total before GST</strong></td><td><strong>₹2,788</strong></td><td><strong>₹3,732</strong></td><td><strong>₹944</strong></td></tr></tbody></table></div>
+<p>Together, these small differences add about a third to the bill. The wrong weight also pushed up the fuel charge.</p></section>
+<section><h2>Set up the Excel sheet</h2>
+<p>Use one row for each docket. Dispatch fills the first group on loading day. Accounts fills the second when the bill comes.</p>
+<ol><li><strong>From dispatch:</strong> docket number, date, transporter, destination, number of boxes, box size and scale weight.</li>
+<li><strong>From the bill:</strong> bill number, billed weight, freight, fuel, each extra charge, and total before GST.</li>
+<li><strong>Worked out by Excel:</strong> correct weight, expected total and difference.</li></ol>
+<p>Two formulas do most of the work. If scale weight is in column G and volumetric weight in column H, the correct weight is <strong>=MAX(G2,H2)</strong>. If docket numbers are in column A, <strong>=COUNTIF(A:A,A2)</strong> shows how often each one appears. Anything above 1 may have been billed twice.</p>
+<p>Keep docket numbers as text, so that Excel does not drop a zero at the start. Measure each standard carton once and keep a list.</p></section>
+<section><h2>What to do with a difference</h2>
+<div class="tbl"><table><thead><tr><th>What you find</th><th>Next step</th></tr></thead><tbody><tr><td>A few rupees, from rounding</td><td>Ignore it, below a limit you fix in advance</td></tr><tr><td>Billed weight is higher than yours</td><td>Ask for their weighing or measuring record. Send a photo of yours</td></tr><tr><td>Fuel percentage has changed</td><td>Ask which diesel price and date they used</td></tr><tr><td>A charge that is not on your rate page</td><td>Ask who in your company approved it, and when</td></tr><tr><td>Same docket on two bills</td><td>Hold the second entry and ask for a credit note</td></tr><tr><td>Your own record is missing</td><td>Fix your dispatch process. You cannot win this one</td></tr></tbody></table></div>
+<p>Pay the part you agree with on time. Before you hold back or deduct anything, read what your agreement says about disputes.</p></section>
+<section><h2>Two related points: GST and damaged goods</h2>
+<ul><li><strong>GST.</strong> A road transporter who issues a consignment note can charge GST on the bill at 5% or 18%. If they have not chosen to do so, a GST-registered customer generally pays 5% directly to the government. This is called reverse charge. Check which one applies, so that you do not pay both.</li>
+<li><strong>Loss or damage.</strong> Keep this separate from rate queries. Under the Carriage by Road Act, you must give the carrier written notice within 180 days of booking before you can go to court. Your agreement may ask for earlier notice.</li></ul></section>
+<section><h2>When is it worth automating?</h2>
+<p>Start with last month’s bills from your costliest transporter. If 120 dockets take three minutes each, that is six hours of work. Compare that with the money you find.</p>
+<p>If errors are few, a monthly sample check is enough. If they keep coming, software can read the bills, apply your rate page and show only the mismatches. Our article on <a href="/blog/ai-purchase-bill-entry-tally.html">using AI to enter purchase bills</a> explains what such tools still get wrong. First, though, agree the rates and record the weights.</p></section>
+<section><h2>A note on advice</h2><p>This is general information, not tax or legal advice. Ask your CA which GST method applies to your transporters, and a lawyer before you act on a large loss or dispute.</p></section>
+===
+Delhivery help: volumetric weight formula|https://help.delhivery.com/docs/calculating-volumetric-weight
+Allcargo: published Ground Express tariff|https://www.allcargologistics.com/tariff
+ClickPost: guide to surface cargo charges and surcharges|https://www.clickpost.ai/blog/gati-courier-charges
+FreightWaves: common freight invoice errors|https://www.freightwaves.com/news/freight-invoice-audits-and-why-they-matter
+GST Council: FAQ on GST rates, including goods transport agencies|https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf
+BUSY: GST on freight charges|https://busy.in/gst-rates/freight-charges/
+IncorpX: GST on goods transport agencies and reverse charge|https://www.incorpx.io/blog/gst-on-goods-transport-agency-gta
+Indian Kanoon: Carriage by Road Act 2007, section 16|https://future.indiankanoon.org/doc/66409536/
+Lawgist: Carriage by Road Act 2007, section 16|https://lawgist.in/carriage-by-road-act/16
